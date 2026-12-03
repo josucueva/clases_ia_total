@@ -39,3 +39,6 @@ Thumbs.db
 *.bbl
 *.blg
 
+
+# Documentos privados: TDR, asistencia, registros e informe
+informe/
