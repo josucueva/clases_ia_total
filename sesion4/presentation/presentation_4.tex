@@ -1,0 +1,402 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setsansfont{Inter 18pt}[BoldFont={Inter 18pt SemiBold}]
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{tikz}
+\graphicspath{{sesion4/presentation/images/}{images/}}
+
+\definecolor{tinta}{HTML}{191A20}
+\definecolor{azul}{HTML}{224765}
+\definecolor{tarjeta}{HTML}{F5F5F5}
+\definecolor{imagenA}{HTML}{D9E1F2}
+\definecolor{imagenB}{HTML}{DDEBE3}
+
+\setbeamercolor{normal text}{fg=tinta,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Coordinates follow the 1398x786 canvas used in session 1.
+\newcommand{\px}[1]{\dimexpr\paperwidth*#1/1398\relax}
+\newcommand{\py}[1]{\dimexpr\paperheight*#1/786\relax}
+\newcommand{\mentinode}[6]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=left]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\centernode}[6]{%
+  \node[anchor=center,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=center]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\panel}[4]{%
+  \fill[tarjeta,rounded corners=5pt]
+    ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    rectangle
+    ([xshift=\px{#3},yshift=-\py{#4}]current page.north west);%
+}
+\newcommand{\flecha}[3]{%
+  \draw[->,line width=1pt] ([xshift=\px{#1},yshift=-\py{#3}]current page.north west) -- ([xshift=\px{#2},yshift=-\py{#3}]current page.north west);%
+}
+% Imagen 8:5 (o la proporción indicada): si el archivo existe se incluye; si no, queda un recuadro de reserva.
+% #1 archivo, #2 x, #3 y, #4 ancho, #5 alto de la reserva (lienzo 1398x786).
+\newcommand{\imagen}[5]{%
+  \IfFileExists{images/#1}{\def\hayimagen{1}}{\IfFileExists{sesion4/presentation/images/#1}{\def\hayimagen{1}}{\def\hayimagen{0}}}%
+  \if\hayimagen1
+    \node[anchor=north west,inner sep=0] at ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      {\includegraphics[width=\px{#4}]{#1}};%
+  \else
+    \fill[imagenB,rounded corners=5pt] ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      rectangle ++(\px{#4},-\py{#5});%
+    \node[anchor=center,text=tinta] at ([xshift=\px{#2}+\px{#4}/2,yshift=-\py{#3}-\py{#5}/2]current page.north west)
+      {\fontsize{8}{10}\selectfont #1};%
+  \fi
+}
+
+\definecolor{revisar}{HTML}{F6DCCB}
+\newcommand{\pt}[2]{([xshift=\px{#1},yshift=-\py{#2}]current page.north west)}
+\newcommand{\caja}[5]{\fill[#5,rounded corners=5pt] \pt{#1}{#2} rectangle \pt{#3}{#4};}
+
+\begin{document}
+
+% Portada.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{247}{650}{30}{36}{IA que aprende}
+    \mentinode{55}{345}{620}{11}{16}{Cómo una máquina aprende con ejemplos.}
+    \imagen{portada-aprende.png}{700}{300}{640}{400}
+  \end{tikzpicture}
+\end{frame}
+
+% Agenda.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Hoy}
+    \panel{54}{320}{296}{500}
+    \centernode{175}{370}{210}{9}{13}{1}
+    \centernode{175}{440}{210}{12}{15}{Avance del proyecto}
+    \panel{316}{320}{558}{500}
+    \centernode{437}{370}{210}{9}{13}{2}
+    \centernode{437}{440}{210}{12}{15}{Adivina la regla}
+    \panel{578}{320}{820}{500}
+    \centernode{699}{370}{210}{9}{13}{3}
+    \centernode{699}{440}{210}{12}{15}{Taller de Teachable Machine}
+    \panel{840}{320}{1082}{500}
+    \centernode{961}{370}{210}{9}{13}{4}
+    \centernode{961}{440}{210}{12}{15}{Datos y errores}
+    \panel{1102}{320}{1344}{500}
+    \centernode{1223}{370}{210}{9}{13}{5}
+    \centernode{1223}{440}{210}{12}{15}{Modelo del proyecto}
+    \mentinode{55}{590}{1280}{9}{14}{Pausa a la mitad de la clase.}
+  \end{tikzpicture}
+\end{frame}
+
+% Avance del proyecto.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{150}{560}{19.5}{24}{Avance del proyecto final}
+    \mentinode{55}{330}{560}{10}{15}{En 2 minutos, cada equipo cuenta:}
+    \mentinode{55}{410}{560}{9}{14}{1. Qué piezas hicieron la sesión pasada}
+    \mentinode{55}{470}{560}{9}{14}{2. Qué cambiarían de ellas}
+    \mentinode{55}{570}{560}{8}{13}{Al terminar, el equipo siguiente le hace una pregunta.}
+    \imagen{equipo-proyecto.png}{650}{200}{690}{431}
+  \end{tikzpicture}
+\end{frame}
+
+% Adivina la regla.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Adivina la regla}
+    \mentinode{55}{295}{1280}{9}{14}{En parejas, con cosas de su mesa o su mochila. Sin hablar.}
+    \panel{54}{370}{453}{600}
+    \centernode{254}{425}{359}{11}{15}{1. Separa}
+    \centernode{254}{520}{359}{8}{12}{Pon 10 objetos en dos grupos según una regla secreta.}
+    \panel{499}{370}{899}{600}
+    \centernode{699}{425}{360}{11}{15}{2. Observa}
+    \centernode{699}{520}{360}{8}{12}{Tu pareja mira los grupos sin preguntar nada.}
+    \panel{945}{370}{1344}{600}
+    \centernode{1145}{425}{359}{11}{15}{3. Predice}
+    \centernode{1145}{520}{359}{8}{12}{Le das un objeto nuevo: ¿a qué grupo va?}
+    \mentinode{55}{660}{1280}{8}{11}{Luego cambian de papel. Así aprende una máquina: con ejemplos, no con reglas escritas.}
+  \end{tikzpicture}
+\end{frame}
+
+% Datos, entrenamiento y modelo.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{560}{19.5}{24}{Tres palabras nuevas}
+    \mentinode{55}{310}{560}{9}{14}{\textbf{Datos:} los ejemplos, cada uno con su etiqueta.}
+    \mentinode{55}{410}{560}{9}{14}{\textbf{Entrenamiento:} la máquina busca lo que se repite en cada grupo.}
+    \mentinode{55}{520}{560}{9}{14}{\textbf{Modelo:} lo que aprendió. Sirve para clasificar casos nuevos.}
+    \imagen{datos-entrenamiento-modelo.png}{650}{200}{690}{431}
+  \end{tikzpicture}
+\end{frame}
+
+% Tipos de aprendizaje.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Tres formas de aprender}
+    \panel{54}{290}{453}{540}
+    \centernode{254}{345}{359}{13}{17}{Supervisado}
+    \centernode{254}{450}{359}{9}{13}{Con ejemplos que ya tienen la respuesta. Como estudiar con el solucionario.}
+    \panel{499}{290}{899}{540}
+    \centernode{699}{345}{360}{13}{17}{No supervisado}
+    \centernode{699}{450}{360}{9}{13}{Encuentra grupos por su cuenta. Como ordenar ropa sin instrucciones.}
+    \panel{945}{290}{1344}{540}
+    \centernode{1145}{345}{359}{13}{17}{Por refuerzo}
+    \centernode{1145}{450}{359}{9}{13}{Prueba y aprende de aciertos y errores. Como en un videojuego.}
+    \mentinode{55}{600}{1280}{9}{14}{Hoy usamos el primero: le damos ejemplos con su respuesta.}
+  \end{tikzpicture}
+\end{frame}
+
+% Demostración.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{¿Qué creen que va a pasar?}
+    \mentinode{55}{295}{1280}{9}{14}{El instructor entrena un modelo con tres plantas de Morona Santiago.}
+    \panel{54}{370}{354}{580}
+    \centernode{204}{420}{260}{11}{15}{1. Fotos}
+    \centernode{204}{505}{260}{8}{12}{Ejemplos de cada planta.}
+    \panel{384}{370}{684}{580}
+    \centernode{534}{420}{260}{11}{15}{2. Entrenar}
+    \centernode{534}{505}{260}{8}{12}{La máquina busca patrones.}
+    \panel{714}{370}{1014}{580}
+    \centernode{864}{420}{260}{11}{15}{3. Probar}
+    \centernode{864}{505}{260}{8}{12}{Una foto que no vio.}
+    \panel{1044}{370}{1344}{580}
+    \centernode{1194}{420}{260}{11}{15}{4. Ajustar}
+    \centernode{1194}{505}{260}{8}{12}{Más fotos donde se equivoca.}
+    \mentinode{55}{640}{1280}{8}{11}{Antes de cada paso: ¿qué creen que va a pasar?}
+  \end{tikzpicture}
+\end{frame}
+
+% Mapa del taller.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Taller de Teachable Machine}
+    \panel{54}{320}{354}{500}
+    \centernode{204}{370}{260}{9}{13}{Nivel 1}
+    \centernode{204}{440}{260}{12}{15}{Gestos}
+    \panel{384}{320}{684}{500}
+    \centernode{534}{370}{260}{9}{13}{Nivel 2}
+    \centernode{534}{440}{260}{12}{15}{Objetos}
+    \panel{714}{320}{1014}{500}
+    \centernode{864}{370}{260}{9}{13}{Nivel 3}
+    \centernode{864}{440}{260}{12}{15}{Rompe tu modelo}
+    \panel{1044}{320}{1344}{500}
+    \centernode{1194}{370}{260}{9}{13}{Nivel 4}
+    \centernode{1194}{440}{260}{12}{15}{Mejóralo}
+    \mentinode{55}{570}{1280}{8}{14}{Entra a teachablemachine.withgoogle.com y elige «Proyecto de imagen». No pide cuenta.}
+    \mentinode{55}{615}{1280}{8}{14}{Cada uno en su computador, con la cámara.}
+  \end{tikzpicture}
+\end{frame}
+
+% Nivel 1.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Nivel 1: gestos con la mano}
+    \panel{54}{310}{354}{540}
+    \centernode{204}{360}{260}{11}{15}{1. Clases}
+    \centernode{204}{455}{260}{8}{12}{Pulgar arriba, pulgar abajo y mano abierta.}
+    \panel{384}{310}{684}{540}
+    \centernode{534}{360}{260}{11}{15}{2. Fotos}
+    \centernode{534}{455}{260}{8}{12}{Mantén presionado «Grabar» y mueve un poco la mano.}
+    \panel{714}{310}{1014}{540}
+    \centernode{864}{360}{260}{11}{15}{3. Entrenar}
+    \centernode{864}{455}{260}{8}{12}{Pulsa «Entrenar modelo» y espera.}
+    \panel{1044}{310}{1344}{540}
+    \centernode{1194}{360}{260}{11}{15}{4. Probar}
+    \centernode{1194}{455}{260}{8}{12}{Haz los gestos frente a la cámara.}
+    \mentinode{55}{600}{1280}{9}{14}{¿Acierta siempre? ¿Con qué gesto se confunde?}
+  \end{tikzpicture}
+\end{frame}
+
+% Nivel 2.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Nivel 2: tres objetos}
+    \mentinode{55}{295}{1280}{9}{14}{Nuevo proyecto con tres objetos de tu mesa: un lápiz, una botella, un celular…}
+    \panel{54}{370}{453}{580}
+    \centernode{254}{425}{359}{11}{15}{1. Fotos}
+    \centernode{254}{505}{359}{8}{12}{Unas 10 fotos por objeto.}
+    \panel{499}{370}{899}{580}
+    \centernode{699}{425}{360}{11}{15}{2. Entrenar}
+    \centernode{699}{505}{360}{8}{12}{Entrena el modelo.}
+    \panel{945}{370}{1344}{580}
+    \centernode{1145}{425}{359}{11}{15}{3. Probar}
+    \centernode{1145}{505}{359}{8}{12}{Muestra objetos parecidos que no vio.}
+    \mentinode{55}{640}{1280}{8}{11}{¿Reconoce un lápiz distinto al que usaste para entrenar?}
+  \end{tikzpicture}
+\end{frame}
+
+% Nivel 3.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Nivel 3: rompe tu modelo}
+    \mentinode{55}{295}{1280}{9}{14}{Busca cuándo se equivoca tu modelo del nivel 2.}
+    \panel{54}{370}{354}{580}
+    \centernode{204}{420}{260}{11}{15}{Otro fondo}
+    \centernode{204}{505}{260}{8}{12}{Pon el objeto sobre otra superficie.}
+    \panel{384}{370}{684}{580}
+    \centernode{534}{420}{260}{11}{15}{Poca luz}
+    \centernode{534}{505}{260}{8}{12}{Tapa un poco la cámara o aléjate de la ventana.}
+    \panel{714}{370}{1014}{580}
+    \centernode{864}{420}{260}{11}{15}{Otra mano}
+    \centernode{864}{505}{260}{8}{12}{Que tu compañero sostenga el objeto.}
+    \panel{1044}{370}{1344}{580}
+    \centernode{1194}{420}{260}{11}{15}{Algo parecido}
+    \centernode{1194}{505}{260}{8}{12}{Un objeto que se parezca pero no sea.}
+    \mentinode{55}{640}{1280}{8}{11}{¿Por qué crees que falló?}
+  \end{tikzpicture}
+\end{frame}
+
+% Nivel 4.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Nivel 4: mejóralo}
+    \mentinode{55}{295}{1280}{9}{14}{Agrega fotos en las situaciones donde falló: otros fondos, luces y ángulos. Entrena otra vez.}
+    \panel{54}{370}{661}{580}
+    \centernode{358}{425}{567}{12}{16}{Antes}
+    \centernode{358}{505}{567}{9}{13}{¿Cuántas fotos tenía cada clase? ¿Dónde fallaba?}
+    \panel{737}{370}{1344}{580}
+    \centernode{1041}{425}{567}{12}{16}{Después}
+    \centernode{1041}{505}{567}{9}{13}{¿Ahora acierta en esas situaciones?}
+    \mentinode{55}{640}{1280}{9}{14}{\textcolor{azul}{Más ejemplos y más variados: mejor modelo.}}
+  \end{tikzpicture}
+\end{frame}
+
+% ¿Por qué falló?
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{¿Por qué falló?}
+    \panel{54}{290}{453}{520}
+    \centernode{254}{345}{359}{11}{15}{Solo fotos de día}
+    \centernode{254}{445}{359}{9}{13}{El modelo se equivoca de noche.}
+    \panel{499}{290}{899}{520}
+    \centernode{699}{345}{360}{11}{15}{Muchas más fotos de una clase}
+    \centernode{699}{445}{360}{9}{13}{Casi siempre responde esa clase.}
+    \panel{945}{290}{1344}{520}
+    \centernode{1145}{345}{359}{11}{15}{Siempre el mismo fondo}
+    \centernode{1145}{445}{359}{9}{13}{Aprendió el fondo, no el objeto.}
+    \mentinode{55}{590}{1280}{9}{14}{Un modelo solo sabe lo que hay en sus datos. Si los datos están incompletos, el modelo también.}
+  \end{tikzpicture}
+\end{frame}
+
+% Usos reales.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Modelos que aprenden con imágenes}
+    \panel{54}{290}{453}{520}
+    \centernode{254}{345}{359}{13}{17}{Bosques}
+    \centernode{254}{440}{359}{9}{13}{Detectar deforestación en imágenes de satélite.}
+    \panel{499}{290}{899}{520}
+    \centernode{699}{345}{360}{13}{17}{Fauna}
+    \centernode{699}{440}{360}{9}{13}{Reconocer animales en fotos de cámaras trampa.}
+    \panel{945}{290}{1344}{520}
+    \centernode{1145}{345}{359}{13}{17}{Cultivos}
+    \centernode{1145}{440}{359}{9}{13}{Detectar plagas o enfermedades en hojas.}
+    \mentinode{55}{590}{1280}{9}{14}{¿Qué datos necesitaría cada uno? ¿Qué podría salir mal?}
+  \end{tikzpicture}
+\end{frame}
+
+% Modelo del proyecto.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{120}{1280}{19.5}{24}{Un modelo para nuestro proyecto}
+    \mentinode{55}{205}{1280}{9}{14}{En equipo, elijan dos o tres clases relacionadas con su proyecto o con la comunidad.}
+    \panel{54}{260}{1344}{484}
+    \foreach \y in {316,372,428}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{274}{230}{9}{13}{\textbf{Fotógrafos}}
+    \mentinode{330}{274}{980}{9}{13}{Dos integrantes toman 20 fotos variadas por clase.}
+    \mentinode{80}{330}{230}{9}{13}{\textbf{Entrenador}}
+    \mentinode{330}{330}{980}{9}{13}{Arma las clases en Teachable Machine y entrena el modelo.}
+    \mentinode{80}{386}{230}{9}{13}{\textbf{Probador}}
+    \mentinode{330}{386}{980}{9}{13}{Lo prueba con casos nuevos e intenta romperlo.}
+    \mentinode{80}{442}{230}{9}{13}{\textbf{Documentador}}
+    \mentinode{330}{442}{980}{9}{13}{Anota clases, número de fotos, aciertos y fallas para el Avance 4.}
+    \mentinode{55}{520}{1280}{8}{14}{Ideas: plástico, papel y orgánico; hoja sana y hoja con manchas; fruta verde y madura.}
+    \mentinode{55}{565}{1280}{8}{14}{Al terminar: «Exportar modelo», «Subir mi modelo» y copien el enlace.}
+    \mentinode{55}{610}{1280}{8}{14}{Equipos de cuatro: el documentador también prueba.}
+  \end{tikzpicture}
+\end{frame}
+
+% Galería.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{220}{1280}{19.5}{24}{Prueba el modelo de otro equipo}
+    \mentinode{55}{330}{1280}{10}{15}{Cada equipo deja su modelo abierto en una pantalla.}
+    \mentinode{55}{410}{1280}{9}{14}{Visiten otros puestos e intenten engañar al modelo.}
+    \mentinode{55}{480}{1280}{9}{14}{Cuéntenle al equipo cómo lo engañaron: eso les sirve para mejorarlo.}
+  \end{tikzpicture}
+\end{frame}
+
+% Y nuestro proyecto.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{220}{1280}{19.5}{24}{¿Y en nuestro proyecto?}
+    \mentinode{55}{330}{1280}{10}{15}{En equipo: ¿qué parte de su problema podría resolverse reconociendo imágenes, sonidos o patrones?}
+    \mentinode{55}{430}{1280}{9}{14}{Escríbanlo en tres o cuatro frases: es el bloque 4 de su ficha.}
+    \mentinode{55}{500}{1280}{9}{14}{Tres equipos lo cuentan al grupo.}
+  \end{tikzpicture}
+\end{frame}
+
+% Cierre.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Antes de salir}
+    \mentinode{55}{270}{1280}{9}{14}{Ronda final: tres cosas que aprendimos hoy.}
+    \mentinode{54}{360}{1280}{14}{18}{Para la próxima semana}
+    \panel{54}{430}{661}{610}
+    \centernode{358}{470}{567}{11}{15}{Avance 4 en Moodle}
+    \centernode{358}{550}{567}{9}{13}{Bloque 4: cómo ayuda la IA. Bloque 5: enlace del modelo, clases, fotos y pruebas.}
+    \panel{737}{430}{1344}{610}
+    \centernode{1041}{470}{567}{11}{15}{Fotos de la naturaleza}
+    \centernode{1041}{550}{567}{9}{13}{15 fotos de dos categorías de la naturaleza local.}
+  \end{tikzpicture}
+\end{frame}
+
+% Opcional: sonidos.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Si hay tiempo}}
+    \mentinode{54}{200}{1280}{19.5}{24}{Un modelo que escucha}
+    \mentinode{55}{295}{1280}{9}{14}{En Teachable Machine, elige «Proyecto de audio».}
+    \panel{54}{370}{453}{560}
+    \centernode{254}{425}{359}{11}{15}{Ruido de fondo}
+    \centernode{254}{500}{359}{8}{12}{Graba el aula en silencio.}
+    \panel{499}{370}{899}{560}
+    \centernode{699}{425}{360}{11}{15}{Aplausos}
+    \centernode{699}{500}{360}{8}{12}{Graba varios aplausos.}
+    \panel{945}{370}{1344}{560}
+    \centernode{1145}{425}{359}{11}{15}{Silbidos}
+    \centernode{1145}{500}{359}{8}{12}{Graba varios silbidos.}
+    \mentinode{55}{620}{1280}{8}{11}{¿Distingue tu aplauso del de tu compañero?}
+  \end{tikzpicture}
+\end{frame}
+
+% Opcional: tipos.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Si hay tiempo}}
+    \mentinode{54}{200}{1280}{19.5}{24}{¿Qué tipo de aprendizaje es?}
+    \panel{54}{280}{1344}{520}
+    \foreach \y in {340,400,460}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{294}{50}{9}{13}{\textbf{1}}
+    \mentinode{140}{294}{1180}{9}{13}{Un filtro aprende a separar correo basura con miles de correos marcados.}
+    \mentinode{80}{354}{50}{9}{13}{\textbf{2}}
+    \mentinode{140}{354}{1180}{9}{13}{Una tienda agrupa a sus clientes por lo que compran, sin grupos definidos.}
+    \mentinode{80}{414}{50}{9}{13}{\textbf{3}}
+    \mentinode{140}{414}{1180}{9}{13}{Un robot aprende a caminar cayéndose y volviendo a intentar.}
+    \mentinode{80}{474}{50}{9}{13}{\textbf{4}}
+    \mentinode{140}{474}{1180}{9}{13}{Una app reconoce frutas con fotos etiquetadas.}
+    \mentinode{55}{560}{1280}{8}{11}{Supervisado, no supervisado o por refuerzo: mano arriba por cada opción.}
+  \end{tikzpicture}
+\end{frame}
+
+\end{document}

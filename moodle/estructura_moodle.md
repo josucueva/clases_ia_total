@@ -9,6 +9,7 @@ Cada sesión es una sección de Moodle cuyo nombre es el tema de la sesión, esc
 | Sesión 1 | ¿Qué es la inteligencia artificial? |
 | Sesión 2 | ¿Cómo pedirle ayuda a la IA? |
 | Sesión 3 | ¿Cómo crea imágenes, audio y video la IA? |
+| Sesión 4 | ¿Cómo aprende una máquina? |
 
 Dentro de cada sección van los mismos elementos y en este orden:
 
@@ -17,10 +18,10 @@ Dentro de cada sección van los mismos elementos y en este orden:
 | 1 | Introducción a la sesión | Área de texto y medios | Sí |
 | 2 | Video | URL | Sí |
 | 3 | Presentación | Archivo (PDF) | Sí |
-| 4 | Tareas de la sesión, si las hay | Tarea | Sí |
+| 4 | Tareas individuales de la sesión, si las hay | Tarea | Sí |
 | 5 | Plan de la sesión | Archivo (PDF) | No, oculto |
 
-Los recursos ocultos, como el plan, quedan dentro de la misma sección: solo los ve el equipo docente.
+Los recursos ocultos, como el plan, quedan dentro de la misma sección: solo los ve el equipo docente. Las entregas del proyecto final (Avance 1, 2, 3…) no van en las sesiones: están todas en la sección Proyecto final.
 
 Además de las secciones de cada sesión, el curso tiene dos secciones fijas al inicio: **General** y **Proyecto final**.
 
@@ -37,10 +38,83 @@ Además de las secciones de cada sesión, el curso tiene dos secciones fijas al 
 
 ## Proyecto final
 
-Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un grupo por equipo de proyecto y un agrupamiento **«Equipos del proyecto»** que los incluya a todos.
+Esta sección reúne todo lo que los equipos entregan sobre su proyecto. Cada avance llena uno o más **bloques de la ficha del proyecto**. En la última sesión, el equipo docente descarga las entregas («Descargar todas las entregas» en cada tarea) y arma con esos bloques la versión final que se muestra a la comunidad en la Feria.
+
+Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un grupo por equipo y un agrupamiento **«Equipos del proyecto»** que los incluya a todos.
 
 | Orden | Elemento | Tipo | Configuración |
 |---|---|---|---|
+| 1 | Introducción | Área de texto y medios | Texto abajo. |
+| 2 | Así será la ficha de su proyecto | Página | Los siete bloques, abajo. |
+| 3 | Foro de mi equipo | Foro | *Modo de grupo:* grupos separados. *Agrupamiento:* Equipos del proyecto. |
+| 4… | Avance 1, Avance 2, Avance 3… | Tarea, una por sesión | *Entrega en grupo:* sí. *Agrupamiento:* Equipos del proyecto. *Entrega:* texto en línea y archivos. *Fecha límite:* el día antes de la sesión siguiente. *Restricción de acceso:* visible desde el día de su sesión. |
+| Último | Estado de los proyectos | Archivo o enlace a hoja de cálculo, **oculto** | Una fila por equipo y una columna por sesión: idea clara, en definición o sin avance. |
+
+**Introducción:**
+
+> En equipos de 4 o 5 personas, van a diseñar un proyecto que use inteligencia artificial para resolver un problema real de San Juan Bosco o de Morona Santiago, y lo presentarán a la comunidad en la Feria. Después de cada sesión, su equipo sube aquí un avance. Cada avance completa una parte de la ficha de su proyecto; al final, con todo lo que suban, armaremos la versión que verá la gente del pueblo. Si entrevistan a alguien, no suban su nombre, teléfono ni fotos sin su permiso.
+
+**Así será la ficha de su proyecto:**
+
+> | Bloque | Qué contiene |
+> |---|---|
+> | 1. Identidad | Nombre del proyecto, integrantes y logo. |
+> | 2. El problema | Qué problema queremos resolver y a quién afecta. |
+> | 3. Lo que averiguamos | Datos, entrevistas y observaciones, con su fuente. |
+> | 4. Nuestra solución | Cómo ayuda la IA a resolver el problema. |
+> | 5. Prototipo | Lo que construimos: modelo, chatbot o automatización, con capturas o enlace. |
+> | 6. Imagen y video | Portada y reel del proyecto. |
+> | 7. Qué aprendimos | Qué funcionó, qué falta y cuál es el siguiente paso. |
+>
+> En cada avance, escriban el número del bloque antes de cada respuesta. Así todo queda ordenado.
+
+**Avances y bloques:**
+
+| Avance | Sesión | Bloques | Qué se sube |
+|---|---|---|---|
+| 1 | 1 | 1, 2 y 3 | Nombre provisional, problema e información recolectada. |
+| 2 | 2 | 3 | Respuestas a las preguntas pendientes, con fuente. Opcional: podcast de NotebookLM en .mp3. |
+| 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
+| 4 | 4 | 4 y 5 | Cómo podría ayudar la IA al proyecto y el enlace del modelo de Teachable Machine. |
+| 5 | 5 | 4 y 5 | Idea de automatización o chatbot para el proyecto. |
+| 6 | 6 | 2 y 4 | Problema en una oración y solución elegida (ficha de diseño). |
+| 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
+| 8 | 8 | 7 | Qué aprendimos y siguiente paso; textos finales revisados. |
+
+Los avances 5 a 8 se detallan al planificar cada sesión.
+
+**Instrucciones de Avance 1:**
+
+> **Bloque 1.** Nombre provisional del proyecto e integrantes del equipo.
+> **Bloque 2.** ¿Qué problema quieren resolver y a quién afecta?
+> **Bloque 3.** ¿Qué información consiguieron (notas, datos, entrevistas, fotos de lugares) y de dónde salió cada dato?
+>
+> Quiten nombres y teléfonos de las personas entrevistadas.
+
+La sesión 1 ya pasó, pero conviene crear esta tarea igual: así lo recolectado queda guardado para armar la ficha.
+
+**Instrucciones de Avance 2:**
+
+> **Bloque 3.** En la sesión 2, la IA les hizo preguntas sobre su proyecto. Escriban cada pregunta que quedó pendiente, lo que averiguaron y de dónde lo sacaron.
+> Opcional: suban el podcast de NotebookLM descargado en .mp3.
+
+El podcast se sube como archivo y no como enlace de NotebookLM: así nadie tiene que compartir su cuaderno ni su cuenta.
+
+**Instrucciones de Avance 3:**
+
+> **Bloque 1.** El logo del proyecto (imagen).
+> **Bloque 6.** La portada (imagen), la locución (audio) y el reel de 30 segundos (video). En el texto, copien los prompts de la portada y el logo.
+>
+> Revisen que cada pieza diga «Hecho con IA» y que no aparezcan caras ni voces de personas reales.
+
+Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos suele pesar entre 10 y 40 MB. Si el límite es menor, permite que suban el video a Google Drive y peguen el enlace en el texto, con acceso «cualquier persona con el enlace».
+
+**Instrucciones de Avance 4:**
+
+> **Bloque 4.** ¿Qué parte de su problema podría resolverse reconociendo imágenes, sonidos o patrones? Escríbanlo en tres o cuatro frases.
+> **Bloque 5.** El enlace del modelo que entrenaron en Teachable Machine, qué categorías usaron, cuántas fotos tenía cada una y una captura de una prueba que acertó y otra que falló.
+
+---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
 | 2 | Foro de mi equipo | Foro | *Modo de grupo:* grupos separados. *Agrupamiento:* Equipos del proyecto. Cada equipo solo ve el suyo. |
 | 3 | Estado de los proyectos | Archivo o enlace a hoja de cálculo, **oculto** | Una fila por equipo y una columna por sesión: idea clara, en definición o sin avance. |
@@ -53,22 +127,8 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 
 ## ¿Qué es la inteligencia artificial? (sesión 1, ya publicada)
 
-Ya tiene introducción, video, presentación y plan oculto. Solo falta una cosa:
+Ya tiene introducción, video, presentación y plan oculto. Su avance (Avance 1) está en la sección Proyecto final.
 
-| Orden | Elemento | Tipo | Configuración |
-|---|---|---|---|
-| 4 | Avance 1 · Información para el proyecto | Tarea | *Entrega en grupo:* sí. *Agrupamiento:* Equipos del proyecto. *Entrega:* texto en línea y archivos. *Fecha límite:* el día antes de la sesión 2. |
-
-**Instrucciones de Avance 1:**
-
-> Suban la información que recolectaron para su proyecto:
-> 1. ¿Qué problema quieren resolver y a quién afecta?
-> 2. ¿Qué información consiguieron? (notas, datos, entrevistas, fotos de lugares)
-> 3. ¿De dónde salió cada dato?
->
-> Quiten nombres y teléfonos de las personas entrevistadas. Esta información la usarán en la sesión 2.
-
-La sesión 1 ya pasó, pero conviene crear esta tarea igual: así lo recolectado queda guardado y en la sesión 2 lo tienen a mano para el podcast de NotebookLM.
 
 > **Antes de mantener publicada la presentación de la sesión 1:** tiene dos diapositivas «Mentimeter →» (después de «La IA en nuestra vida» y antes de «¿Qué aprendimos hoy?»). Conviene quitarlas o cambiarlas.
 
@@ -82,8 +142,7 @@ La sesión 1 ya pasó, pero conviene crear esta tarea igual: así lo recolectado
 | 2 | Video: ¿cómo escribir un buen prompt? | URL | Ver criterios abajo. |
 | 3 | Presentación de la sesión 2 | Archivo | `sesion2/presentation/presentation_2.pdf` |
 | 4 | Tarea escolar con IA | Tarea | Individual. *Entrega:* texto en línea. *Fecha límite:* el día antes de la sesión 3. |
-| 5 | Avance 2 · Lo que nos faltaba averiguar | Tarea | *Entrega en grupo:* sí. *Agrupamiento:* Equipos del proyecto. *Entrega:* texto en línea y archivos (acepta .mp3). *Fecha límite:* el día antes de la sesión 3. |
-| 6 | Plan de la sesión 2 | Archivo, **oculto** | `sesion2/plan/plan_sesion_2.pdf` (incluye la lista de cotejo). |
+| 5 | Plan de la sesión 2 | Archivo, **oculto** | `sesion2/plan/plan_sesion_2.pdf` (incluye la lista de cotejo). |
 
 **Introducción:**
 
@@ -111,16 +170,6 @@ Dejé la plantilla en la introducción para que puedan copiarla después de clas
 >
 > No pegues la tarea completa ni la respuesta larga de la IA: solo lo que se pide.
 
-**Instrucciones de Avance 2:**
-
-> En clase, la IA les hizo preguntas sobre su proyecto y anotaron las que no supieron responder. Averigüen esas respuestas y suban:
-> 1. Las preguntas que quedaron pendientes.
-> 2. Lo que averiguaron para cada una y de dónde lo sacaron.
-> 3. Opcional: el podcast de NotebookLM, descargado en .mp3.
->
-> Esto es lo que van a contar en los 2 minutos de avance de la sesión 3.
-
-El podcast se sube como archivo y no como enlace de NotebookLM: así nadie tiene que compartir su cuaderno ni su cuenta.
 
 ---
 
@@ -132,8 +181,7 @@ El podcast se sube como archivo y no como enlace de NotebookLM: así nadie tiene
 | 2 | Video: ¿cómo crea imágenes una IA? | URL | Ver criterios abajo. |
 | 3 | Presentación de la sesión 3 | Archivo | `sesion3/presentation/presentation_3.pdf` |
 | 4 | Mi imagen y uso responsable | Tarea | Individual. *Entrega:* texto en línea y un archivo de imagen. *Fecha límite:* el día antes de la sesión 4. |
-| 5 | Avance 3 · Piezas del proyecto | Tarea | *Entrega en grupo:* sí. *Agrupamiento:* Equipos del proyecto. *Entrega:* archivos (imagen, audio y video) y texto en línea. *Fecha límite:* el día antes de la sesión 4. |
-| 6 | Plan de la sesión 3 | Archivo, **oculto** | `sesion3/plan/plan_sesion_3.pdf` (incluye la lista de cotejo). |
+| 5 | Plan de la sesión 3 | Archivo, **oculto** | `sesion3/plan/plan_sesion_3.pdf` (incluye la lista de cotejo). |
 
 **Introducción:**
 
@@ -156,20 +204,38 @@ El podcast se sube como archivo y no como enlace de NotebookLM: así nadie tiene
 > 2. ¿Dónde publicarías esta imagen y cómo indicarías que la hizo una IA?
 > 3. Piensa en un caso en el que usar una imagen, una voz o un video hecho con IA podría hacerle daño a alguien. ¿Qué harías para evitarlo?
 
-**Instrucciones de Avance 3:**
 
-> Suban las piezas de su proyecto:
-> 1. La portada y el logo (imagen).
-> 2. La locución (audio).
-> 3. El reel de 30 segundos (video).
-> 4. En el texto: los prompts que usaron para la portada y el logo.
+---
+
+## ¿Cómo aprende una máquina? (sesión 4)
+
+| Orden | Elemento | Tipo | Configuración |
+|---|---|---|---|
+| 1 | Introducción | Área de texto y medios | Texto abajo. |
+| 2 | Video: ¿cómo aprende una máquina? | URL | Ver criterios abajo. |
+| 3 | Presentación de la sesión 4 | Archivo | `sesion4/presentation/presentation_4.pdf` |
+| 4 | Fotos de la naturaleza | Tarea | Individual. *Entrega:* archivos (imágenes). *Fecha límite:* el día antes de la sesión 5. |
+| 5 | Plan de la sesión 4 | Archivo, **oculto** | `sesion4/plan/plan_sesion_4.pdf` (incluye la lista de cotejo). |
+
+El Avance 4 del proyecto se crea en la sección Proyecto final.
+
+**Introducción:**
+
+> ¿Cómo aprende una máquina a reconocer una planta, un gesto o un residuo? Igual que nosotros: con ejemplos. En esta sesión vamos a jugar a adivinar reglas, conocer tres palabras clave (datos, entrenamiento y modelo) y entrenar nuestros propios modelos en Teachable Machine, sin crear cuentas. También veremos por qué un modelo se equivoca y cada equipo entrenará uno para su proyecto.
 >
-> Revisen que cada pieza diga «Hecho con IA» y que no aparezcan caras ni voces de personas reales. En el avance de la sesión 4 cuentan qué cambiarían de estas piezas.
+> **Para traer:** objetos relacionados con su proyecto para fotografiar (por ejemplo, residuos, hojas o frutas).
 
-Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos suele pesar entre 10 y 40 MB. Si el límite es menor, permite que suban el video a Google Drive y peguen el enlace en el texto, con acceso «cualquier persona con el enlace».
+**Criterios para elegir el video:**
+- En español y de menos de 8 minutos.
+- Explica con ejemplos cotidianos cómo aprende una máquina a partir de datos.
+- Si es posible, muestra Teachable Machine o un clasificador de imágenes sencillo.
+
+**Instrucciones de Fotos de la naturaleza:**
+
+> Toma 15 fotos de cada una de dos categorías de la naturaleza de tu comunidad (por ejemplo, hojas sanas y hojas enfermas, o dos tipos de árboles). Varía el fondo, la luz y la distancia. No incluyas personas.
 
 ---
 
 ## Próximas sesiones
 
-Cada sesión nueva lleva como nombre su tema en forma de pregunta y repite el esquema: introducción, video, presentación, tareas (incluido el **Avance N** del proyecto como entrega en grupo) y el plan oculto al final.
+Cada sesión nueva lleva como nombre su tema en forma de pregunta y repite el esquema: introducción, video, presentación, tareas individuales y el plan oculto al final. Su avance del proyecto se agrega en la sección Proyecto final, según la tabla de avances.
