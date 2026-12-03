@@ -9,7 +9,7 @@ Cada sesión es una sección de Moodle cuyo nombre es el tema de la sesión, esc
 | Sesión 1 | ¿Qué es la inteligencia artificial? |
 | Sesión 2 | ¿Cómo pedirle ayuda a la IA? |
 | Sesión 3 | ¿Cómo crea imágenes, audio y video la IA? |
-| Sesión 4 | ¿Cómo aprende una máquina? |
+| Sesión 4 | ¿Cómo aprende una máquina y cómo crea un video? |
 
 Dentro de cada sección van los mismos elementos y en este orden:
 
@@ -75,7 +75,7 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 | 1 | 1 | 1, 2 y 3 | Nombre provisional, problema e información recolectada. |
 | 2 | 2 | 3 | Respuestas a las preguntas pendientes, con fuente. Opcional: podcast de NotebookLM en .mp3. |
 | 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
-| 4 | 4 | 4 y 5 | Cómo podría ayudar la IA al proyecto y el enlace del modelo de Teachable Machine. |
+| 4 | 4 | 1 a 5 | Ficha completa hasta el prototipo, en clase: incluye el enlace del modelo de Teachable Machine. |
 | 5 | 5 | 4 y 5 | Idea de automatización o chatbot para el proyecto. |
 | 6 | 6 | 2 y 4 | Problema en una oración y solución elegida (ficha de diseño). |
 | 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
@@ -109,10 +109,16 @@ El podcast se sube como archivo y no como enlace de NotebookLM: así nadie tiene
 
 Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos suele pesar entre 10 y 40 MB. Si el límite es menor, permite que suban el video a Google Drive y peguen el enlace en el texto, con acceso «cualquier persona con el enlace».
 
-**Instrucciones de Avance 4:**
+**Instrucciones de Avance 4** (se completa en clase, en la sesión 4):
 
-> **Bloque 4.** ¿Qué parte de su problema podría resolverse reconociendo imágenes, sonidos o patrones? Escríbanlo en tres o cuatro frases.
-> **Bloque 5.** El enlace del modelo que entrenaron en Teachable Machine, qué categorías usaron, cuántas fotos tenía cada una y una captura de una prueba que acertó y otra que falló.
+> Completen o actualicen los bloques 1 a 5 de su ficha. Escriban el número del bloque antes de cada respuesta.
+> **Bloque 1.** Nombre del proyecto, integrantes y logo.
+> **Bloque 2.** Qué problema quieren resolver y a quién afecta.
+> **Bloque 3.** Lo que averiguaron, con la fuente de cada dato.
+> **Bloque 4.** Cómo podría ayudar la IA a resolver el problema, en tres o cuatro frases.
+> **Bloque 5.** El enlace del modelo de Teachable Machine, las clases que usaron, cuántas fotos tenía cada una y una captura de una prueba que acertó y otra que falló.
+>
+> Indiquen qué partes hicieron con ayuda de la IA y no incluyan datos personales de las personas entrevistadas.
 
 ---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
@@ -207,32 +213,30 @@ Dejé la plantilla en la introducción para que puedan copiarla después de clas
 
 ---
 
-## ¿Cómo aprende una máquina? (sesión 4)
+## ¿Cómo aprende una máquina y cómo crea un video? (sesión 4)
 
 | Orden | Elemento | Tipo | Configuración |
 |---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
 | 2 | Video: ¿cómo aprende una máquina? | URL | Ver criterios abajo. |
 | 3 | Presentación de la sesión 4 | Archivo | `sesion4/presentation/presentation_4.pdf` |
-| 4 | Fotos de la naturaleza | Tarea | Individual. *Entrega:* archivos (imágenes). *Fecha límite:* el día antes de la sesión 5. |
-| 5 | Plan de la sesión 4 | Archivo, **oculto** | `sesion4/plan/plan_sesion_4.pdf` (incluye la lista de cotejo). |
+| 4 | Plan de la sesión 4 | Archivo, **oculto** | `sesion4/plan/plan_sesion_4.pdf` (incluye la lista de cotejo). |
 
-El Avance 4 del proyecto se crea en la sección Proyecto final.
+Esta sesión no tiene tarea individual. En clase, cada equipo completa la ficha del proyecto en la tarea Avance 4 de la sección Proyecto final.
 
 **Introducción:**
 
-> ¿Cómo aprende una máquina a reconocer una planta, un gesto o un residuo? Igual que nosotros: con ejemplos. En esta sesión vamos a jugar a adivinar reglas, conocer tres palabras clave (datos, entrenamiento y modelo) y entrenar nuestros propios modelos en Teachable Machine, sin crear cuentas. También veremos por qué un modelo se equivoca y cada equipo entrenará uno para su proyecto.
+> En esta sesión entrenamos nuestro propio modelo en Teachable Machine, sin crear cuentas: así veremos cómo aprende una máquina con ejemplos. También veremos cómo crea video la IA, cómo reconocer un video falso y cómo escribir un prompt de video. La última hora es para completar en Moodle la ficha del proyecto de cada equipo.
 >
-> **Para traer:** objetos relacionados con su proyecto para fotografiar (por ejemplo, residuos, hojas o frutas).
+> **Para traer:** objetos relacionados con su proyecto para fotografiar (por ejemplo, residuos, hojas o frutas) y las notas y piezas de su proyecto.
+>
+> **Fórmula para un prompt de video:**
+> Sujeto + Acción + Escena + Cámara + Estilo + Duración
 
 **Criterios para elegir el video:**
 - En español y de menos de 8 minutos.
 - Explica con ejemplos cotidianos cómo aprende una máquina a partir de datos.
 - Si es posible, muestra Teachable Machine o un clasificador de imágenes sencillo.
-
-**Instrucciones de Fotos de la naturaleza:**
-
-> Toma 15 fotos de cada una de dos categorías de la naturaleza de tu comunidad (por ejemplo, hojas sanas y hojas enfermas, o dos tipos de árboles). Varía el fondo, la luz y la distancia. No incluyas personas.
 
 ---
 

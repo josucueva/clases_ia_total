@@ -15,171 +15,161 @@
 \begin{document}
 \begin{center}
 {\Huge\sffamily\bfseries Plan de actividades: sesión 4}\\[6pt]
-{\Large IA que aprende: conceptos básicos de machine learning}\\[5pt]
+{\Large IA que aprende y crea video}\\[5pt]
 {\large Programa IA Total | San Juan Bosco, Morona Santiago}\\[8pt]
-{\small Guía para coordinación entre instructor y asistente técnico | Versión 1.0 | Diciembre de 2026}
+{\small Guía para coordinación entre instructor y asistente técnico | Versión 2.0 | Diciembre de 2026}
 \end{center}
 \begin{actividad}{Alcance del documento}
-Esta guía indica qué actividades realizar, cuándo, con qué materiales y cómo participan los estudiantes. No establece las palabras del instructor ni sustituye sus explicaciones. La sesión trata sobre cómo aprende una máquina a partir de ejemplos: datos, entrenamiento y modelo; los tipos de aprendizaje; la calidad y los sesgos de los datos; y el entrenamiento de un clasificador de imágenes en Teachable Machine para el proyecto final.
+Esta guía indica qué actividades realizar, cuándo, con qué materiales y cómo participan los estudiantes. No establece las palabras del instructor ni sustituye sus explicaciones. La sesión tiene tres partes: cómo aprende una máquina con ejemplos y el entrenamiento de un modelo en Teachable Machine; cómo crea video la IA y cómo escribir un prompt de video; y una hora para que cada equipo complete en Moodle la ficha de su proyecto final.
 \end{actividad}
 
 \section{Datos y objetivos}
 \noindent\begin{tabularx}{\textwidth}{@{}p{3.3cm}X@{}}\toprule
 \textbf{Grupo} & 40--50 estudiantes de bachillerato, cada uno con computador (con cámara) y celular conectados a internet; equipos de proyecto final de 4--5 integrantes.\\
 \textbf{Duración} & 240 minutos presenciales, con una pausa de 15 minutos.\\
-\textbf{Tema} & Machine learning: aprender con ejemplos; datos, entrenamiento y modelo; aprendizaje supervisado, no supervisado y por refuerzo; calidad y sesgos de los datos; clasificación de imágenes con Teachable Machine.\\
-\textbf{Materiales} & Presentación PDF (18 diapositivas y 2 opcionales); fotos de tres plantas de Morona Santiago para la demostración; objetos para los modelos de equipo; lista de cotejo (sección 4); Teachable Machine (sin cuenta).\\
-\textbf{Productos} & Por estudiante: modelos de los niveles del taller. Por equipo: modelo del proyecto exportado con enlace y su documentación para el Avance 4.\\\bottomrule
+\textbf{Tema} & Machine learning: datos, entrenamiento y modelo; clasificación de imágenes con Teachable Machine. Video generado con IA: cómo se produce, cómo reconocer videos falsos y cómo escribir un prompt de video. Ficha del proyecto final.\\
+\textbf{Materiales} & Presentación PDF (16 diapositivas y 1 opcional); fotos de tres plantas de Morona Santiago; objetos para los modelos de equipo; dos o tres videos generados con anticipación; una cuenta del instructor en una herramienta de video con IA; Teachable Machine (sin cuenta); Moodle; lista de cotejo (sección 4).\\
+\textbf{Productos} & Por equipo: modelo de Teachable Machine con enlace, un prompt de video y la ficha del proyecto con los bloques 1 a 5 en Moodle (Avance 4).\\\bottomrule
 \end{tabularx}
 
 \medskip
-Al terminar, los estudiantes podrán explicar con sus palabras qué son los datos, el entrenamiento y el modelo; distinguir los tres tipos de aprendizaje con ejemplos cotidianos; entrenar, probar y mejorar un clasificador de imágenes; explicar por qué un modelo falla cuando sus datos son pocos o poco variados; y proponer cómo reconocer imágenes o patrones podría ayudar a su proyecto.
+Al terminar, los estudiantes podrán explicar con sus palabras qué son los datos, el entrenamiento y el modelo; entrenar y probar un clasificador de imágenes; explicar cómo la IA crea un video y reconocer señales de un video falso; escribir un prompt de video con sujeto, acción, escena, cámara, estilo y duración; y documentar su proyecto en la ficha de Moodle.
 
 \section{Cronograma general}
 \small
 \begin{longtable}{@{}p{2.0cm}p{1.1cm}p{5.2cm}p{5.6cm}@{}}
 \toprule \textbf{Minutos} & \textbf{Dur.} & \textbf{Bloque} & \textbf{Modalidad}\\\midrule\endhead
 00--05 & 5 & Inicio & Diapositivas 1--2. Objetivo y agenda.\\
-05--30 & 25 & Avance del proyecto final & Diapositiva 3. Cada equipo, 2 minutos y una pregunta.\\
-30--45 & 15 & Adivina la regla & Diapositiva 4. En parejas.\\
-45--55 & 10 & Datos, entrenamiento y modelo & Diapositivas 5--6. Explicación con ejemplos.\\
-55--70 & 15 & Demostración en vivo & Diapositiva 7. El grupo predice cada paso.\\
-70--110 & 40 & Taller de Teachable Machine & Diapositivas 8--12. Individual y en parejas.\\
-110--125 & 15 & Pausa & ---\\
-125--140 & 15 & ¿Por qué falló? Usos reales & Diapositivas 13--14. Todo el grupo.\\
-140--190 & 50 & Un modelo para nuestro proyecto & Diapositiva 15. En equipos, con roles.\\
-190--210 & 20 & Prueba el modelo de otro equipo & Diapositiva 16. Galería entre equipos.\\
-210--225 & 15 & ¿Y en nuestro proyecto? & Diapositiva 17. En equipos.\\
-225--240 & 15 & Cierre y tarea & Diapositiva 18.\\
---- & --- & Si hay tiempo & Diapositivas 19--20. Modelo de sonidos y tipos de aprendizaje.\\\bottomrule
+05--25 & 20 & Avance del proyecto final & Diapositiva 3. Cada equipo, 90 segundos y una pregunta.\\
+25--40 & 15 & Adivina la regla y tres palabras nuevas & Diapositivas 4--5. En parejas y explicación.\\
+40--50 & 10 & Demostración en vivo & Diapositiva 6. El grupo predice cada paso.\\
+50--85 & 35 & Teachable Machine & Diapositivas 7--8. Gestos individuales y modelo del proyecto en equipo.\\
+85--100 & 15 & Pausa & ---\\
+100--135 & 35 & Video con IA & Diapositivas 9--12. Explicación, videos falsos y prompt de video por equipo.\\
+135--200 & 65 & Ficha del proyecto en Moodle & Diapositivas 13--14. En equipos.\\
+200--225 & 25 & Muestra & Diapositiva 15. Videos generados y tres fichas.\\
+225--240 & 15 & Cierre y tarea & Diapositiva 16.\\
+--- & --- & Si hay tiempo & Diapositiva 17. Rompe tu modelo.\\\bottomrule
 \end{longtable}
 \normalsize
-La sesión abre con el avance de cada equipo y dedica la segunda mitad a que cada equipo entrene un modelo relacionado con su proyecto y piense cómo usarlo.
+El video tarda varios minutos en generarse: el instructor lanza los prompts al final del bloque de video y los resultados se ven en la muestra, después de la hora de Moodle.
 
 \section{Desarrollo de la sesión}
 \subsection{00--05 | Inicio}
 \diapos{1--2.}
-Presentar el objetivo (entender cómo aprende una máquina y entrenar un modelo propio) y la agenda. Los equipos se sientan juntos.
+Presentar el objetivo y la agenda. Los equipos se sientan juntos.
 
-\subsection{05--30 | Avance del proyecto final}
+\subsection{05--25 | Avance del proyecto final}
 \diapos{3.}
-Cada equipo cuenta en 2 minutos qué piezas hizo la sesión pasada (portada, logo, locución y reel) y qué cambiaría de ellas. Al terminar, el equipo siguiente le hace una pregunta. El asistente controla el tiempo; el instructor anota el estado de cada proyecto y al final da una retroalimentación general breve.
+Cada equipo cuenta en 90 segundos qué piezas hizo la sesión pasada y qué cambiaría de ellas. Al terminar, el equipo siguiente le hace una pregunta. El asistente controla el tiempo; el instructor anota el estado de cada proyecto.
 
-\subsection{30--45 | Adivina la regla}
-\diapos{4.}
-En parejas, uno separa 10 objetos de su mesa o mochila en dos grupos según una regla secreta (por ejemplo, «se pueden doblar» y «no se pueden doblar»). El otro observa los grupos sin preguntar y, cuando recibe un objeto nuevo, dice a qué grupo va. Luego cambian de papel. Al final, dos o tres parejas cuentan su regla y si la adivinaron. Cierre: así aprende una máquina, con ejemplos y no con reglas escritas.
-
-\subsection{45--55 | Datos, entrenamiento y modelo}
-\diapos{5--6.}
+\subsection{25--40 | Adivina la regla y tres palabras nuevas}
+\diapos{4--5.}
 \begin{enumerate}
-\item 45--50 (diapositiva 5): datos (los ejemplos con su etiqueta, como los dos grupos del juego), entrenamiento (la máquina busca lo que se repite en cada grupo) y modelo (lo que aprendió, que sirve para clasificar casos nuevos, como el objeto nuevo del juego).
-\item 50--55 (diapositiva 6): tres formas de aprender. Supervisado, con ejemplos que ya tienen la respuesta, como estudiar con el solucionario; no supervisado, encontrando grupos por su cuenta, como ordenar ropa sin instrucciones; por refuerzo, aprendiendo de aciertos y errores, como en un videojuego. Hoy se usa el primero.
+\item 25--35 (diapositiva 4). En parejas, uno separa 10 objetos de su mesa o mochila en dos grupos según una regla secreta (por ejemplo, «se pueden doblar» y «no se pueden doblar»). El otro observa sin preguntar y, con un objeto nuevo, dice a qué grupo va. Luego cambian de papel. Dos parejas cuentan su regla. Así aprende una máquina: con ejemplos, no con reglas escritas.
+\item 35--40 (diapositiva 5): datos (los ejemplos con su etiqueta, como los grupos del juego), entrenamiento (la máquina busca lo que se repite en cada grupo) y modelo (lo que aprendió, que clasifica casos nuevos, como el objeto nuevo del juego).
 \end{enumerate}
 
-\subsection{55--70 | Demostración en vivo}
-\diapos{7.}
-El instructor entrena en Teachable Machine un modelo con fotos de tres plantas de Morona Santiago. Antes de cada paso (subir fotos, entrenar, probar, ajustar) pregunta al grupo qué creen que va a pasar. Primero entrena con tres fotos por planta y prueba; luego agrega más fotos, entrena otra vez y el grupo compara los resultados.
+\subsection{40--50 | Demostración en vivo}
+\diapos{6.}
+El instructor entrena en Teachable Machine un modelo con fotos de tres plantas de Morona Santiago. Antes de cada paso pregunta qué creen que va a pasar. Primero entrena con tres fotos por planta y prueba; luego agrega más fotos y compara. Cerrar con la idea de que pocas fotos, siempre el mismo fondo o una sola luz hacen que el modelo se equivoque.
 
-\subsection{70--110 | Taller de Teachable Machine}
-\diapos{8--12.}
-Cada estudiante abre en su computador Teachable Machine, elige «Proyecto de imagen» y usa la cámara del computador. La dirección está en la diapositiva 8. No hace falta cuenta. Al terminar cada nivel, el instructor pide a uno o dos estudiantes que muestren su modelo. El asistente marca la lista de cotejo mientras recorre el aula.
+\subsection{50--85 | Teachable Machine}
+\diapos{7--8.}
 \begin{enumerate}
-\item 70--72 (diapositiva 8): explicar cómo funciona el taller.
-\item 72--82, nivel 1 (diapositiva 9): tres gestos (pulgar arriba, pulgar abajo y mano abierta), fotos con «Mantener para grabar», entrenar y probar. ¿Con qué gesto se confunde?
-\item 82--92, nivel 2 (diapositiva 10): un proyecto nuevo con tres objetos de la mesa, unas 10 fotos por objeto; probar con objetos parecidos que el modelo no vio.
-\item 92--100, nivel 3 (diapositiva 11): romper el modelo del nivel 2 con otro fondo, poca luz, otra mano u otro objeto parecido, y pensar por qué falla.
-\item 100--110, nivel 4 (diapositiva 12): agregar fotos en las situaciones donde falló, entrenar otra vez y comparar antes y después. Más ejemplos y más variados dan un mejor modelo.
+\item 50--60, gestos (diapositiva 7). Cada estudiante abre Teachable Machine en su computador, elige «Proyecto de imagen» y entrena tres gestos con la cámara: pulgar arriba, pulgar abajo y mano abierta. Prueba con otra luz u otro fondo.
+\item 60--85, modelo del proyecto (diapositiva 8). Cada equipo entrena un modelo de dos o tres clases relacionadas con su proyecto o con la comunidad, con los objetos que trajo el instructor o con objetos propios. Roles: dos fotógrafos (20 fotos variadas por clase con la cámara del computador), entrenador, probador y documentador; en equipos de cuatro, el documentador también prueba. Al terminar: «Exportar modelo», «Subir mi modelo» y copiar el enlace. El documentador guarda el enlace y sus notas para la ficha.
 \end{enumerate}
 
-\subsection{110--125 | Pausa}
-Antes de salir, los equipos piensan qué dos o tres clases podrían usar para su modelo del proyecto.
+\subsection{85--100 | Pausa}
+Antes de salir, cada equipo comprueba que tiene guardado el enlace de su modelo.
 
-\subsection{125--140 | ¿Por qué falló? Usos reales}
+\subsection{100--135 | Video con IA}
+\diapos{9--12.}
+\begin{enumerate}
+\item 100--105 (diapositiva 9): cómo crea un video una IA. Parte de lo visto en la sesión anterior: genera una imagen y luego muchos cuadros seguidos, cada uno parecido al anterior. Por eso los videos generados duran pocos segundos y a veces algo se deforma. El instructor muestra dos o tres videos generados antes de la clase.
+\item 105--110 (diapositiva 10): señales de un video falso (manos, dedos o pelo que cambian de forma; agua, humo o sombras que se mueven raro; boca que no coincide con la voz) y la pregunta más importante: quién lo publicó. Un video falso de una persona real puede hacerle mucho daño.
+\item 110--115 (diapositiva 11): fórmula del prompt de video, que suma acción, cámara y duración a la fórmula de imagen. Los estudiantes señalan cada elemento en el ejemplo del tucán.
+\item 115--130 (diapositiva 12): cada equipo escribe un prompt para un video de 5 segundos relacionado con su proyecto, sin personas reales ni marcas, y lo envía al instructor por el medio que indique.
+\item 130--135: el instructor elige tres o cuatro prompts, comenta por qué, y los envía a generar. Los resultados se muestran a las 200.
+\end{enumerate}
+
+\subsection{135--200 | Ficha del proyecto en Moodle}
 \diapos{13--14.}
+Cada equipo completa en la sección Proyecto final de Moodle los bloques 1 a 5 de su ficha: identidad, el problema, lo que averiguamos, nuestra solución (cómo podría ayudar la IA) y prototipo (enlace del modelo de hoy, clases, número de fotos, un acierto y una falla).
 \begin{enumerate}
-\item 125--133 (diapositiva 13): tres causas de error relacionadas con lo que vieron en el nivel 3: solo fotos de día, muchas más fotos de una clase que de otra y siempre el mismo fondo. Un modelo solo sabe lo que hay en sus datos; si los datos están incompletos o desequilibrados, el modelo también. Pedir ejemplos de lo que les pasó en el taller.
-\item 133--140 (diapositiva 14): modelos que aprenden con imágenes para detectar deforestación en imágenes de satélite, reconocer animales en fotos de cámaras trampa y detectar plagas o enfermedades en hojas de cultivos. Para cada uno, el grupo dice qué datos necesitaría y qué podría salir mal.
+\item 135--140 (diapositiva 13): mostrar la sección en Moodle, los siete bloques y la tarea Avance 4.
+\item 140--190: cada integrante redacta un bloque en un documento compartido del equipo (Google Docs); el equipo lo revisa y uno lo sube en la tarea Avance 4, porque la entrega es una por grupo. Si faltan los avances 1 a 3, los suben también. El instructor y el asistente recorren los equipos y revisan cada ficha con la lista de la diapositiva 14.
+\item 190--200 (diapositiva 14): cada equipo revisa su entrega con la lista «Antes de subir»: número de bloque antes de cada respuesta, fuente de cada dato, sin datos personales, enlace del modelo probado en una ventana privada e indicación de qué partes se hicieron con IA.
 \end{enumerate}
 
-\subsection{140--190 | Un modelo para nuestro proyecto}
+\subsection{200--225 | Muestra}
 \diapos{15.}
-Cada equipo entrena un modelo de dos o tres clases relacionadas con su proyecto o con la comunidad (por ejemplo, plástico, papel y orgánico; hoja sana y hoja con manchas; fruta verde y madura). Roles: dos fotógrafos toman unas 20 fotos variadas por clase con la cámara del computador, con los objetos que trajo el instructor o con objetos propios; el entrenador arma las clases y entrena; el probador lo prueba con casos nuevos e intenta romperlo; el documentador anota clases, número de fotos, aciertos y fallas. En equipos de cuatro, el documentador también prueba.
-\begin{enumerate}
-\item 140--145: elegir las clases y repartir roles.
-\item 145--162: tomar las fotos.
-\item 162--180: entrenar, probar y agregar fotos donde falla.
-\item 180--190: «Exportar modelo» → «Subir mi modelo» y copiar el enlace; el documentador lo guarda con sus notas para el Avance 4.
-\end{enumerate}
-El instructor y el asistente recorren los equipos.
-
-\subsection{190--210 | Prueba el modelo de otro equipo}
-\diapos{16.}
-Cada equipo deja su modelo abierto en una pantalla. Los integrantes visitan otros puestos e intentan engañar al modelo con objetos parecidos, otros fondos o poca luz, y le cuentan al equipo cómo lo lograron. El instructor comenta dos o tres casos al final.
-
-\subsection{210--225 | ¿Y en nuestro proyecto?}
-\diapos{17.}
-En equipo, escriben en tres o cuatro frases qué parte de su problema podría resolverse reconociendo imágenes, sonidos o patrones; es el bloque 4 de la ficha del proyecto. Tres equipos lo cuentan al grupo y el instructor comenta si la idea es viable.
+Se proyectan los videos generados con los prompts de los equipos. Para cada uno: ¿hizo lo que pedía el prompt?, ¿qué cambiarían? Luego tres equipos muestran su ficha en Moodle y el instructor da una retroalimentación general.
 
 \subsection{225--240 | Cierre y tarea}
-\diapos{18.}
+\diapos{16.}
 \begin{enumerate}
-\item 225--232, ronda final: tres cosas que aprendimos hoy, en voz alta.
-\item 232--240, tarea: subir en Moodle el Avance 4 (bloque 4: cómo ayuda la IA; bloque 5: enlace del modelo, clases, número de fotos, una prueba que acertó y otra que falló) y tomar 15 fotos de dos categorías de la naturaleza local.
+\item 225--232, ronda final: tres cosas que aprendimos hoy.
+\item 232--240, tarea: completar en Moodle los bloques de la ficha que quedaron pendientes y mejorar el modelo con más fotos, actualizando el enlace en el bloque 5.
 \end{enumerate}
 
 \subsection{Ajuste del tiempo}
-Si el grupo avanza rápido, se usan las diapositivas opcionales: un modelo de sonidos en Teachable Machine («Proyecto de audio»: ruido de fondo, aplausos y silbidos) y un ejercicio para identificar el tipo de aprendizaje en cuatro casos (respuestas: 1 supervisado, 2 no supervisado, 3 por refuerzo, 4 supervisado). Si avanza lento, se omite el nivel 2 y el nivel 3 se hace con el modelo de gestos, y la galería entre equipos se reduce a 10 minutos.
+Si el grupo avanza rápido, se usa la diapositiva opcional: cada equipo busca cuándo se equivoca su modelo (otro fondo, poca luz, otra mano, un objeto parecido), agrega fotos y vuelve a entrenar. Si avanza lento, se omite el ejercicio de gestos y la demostración muestra directamente cómo crear el modelo; la hora de Moodle no se recorta.
 
 \section{Evaluación}
 La evaluación usa tres fuentes:
 \begin{enumerate}
 \item La lista de cotejo, que el asistente completa mientras recorre el aula. Cada casilla se marca con {\sffamily ✓} (logrado), \textasciitilde\ (en proceso) o se deja vacía.
-\item Preguntas orales durante el taller: ¿qué son los datos?, ¿por qué falló tu modelo?, ¿cómo lo mejorarías?
-\item Lo que produce cada equipo: el modelo exportado con enlace y su documentación en el Avance 4.
+\item Preguntas orales: ¿qué son los datos?, ¿por qué se equivocó tu modelo?, ¿cómo reconoces un video falso?
+\item Lo que produce cada equipo: el modelo con enlace, el prompt de video y la ficha del proyecto en Moodle.
 \end{enumerate}
 
 \medskip
 \footnotesize
 \noindent\begin{tabularx}{\textwidth}{@{}l*{6}{>{\centering\arraybackslash}X}@{}}\toprule
-\textbf{Estudiante} & \textbf{Nivel 1} & \textbf{Nivel 2} & \textbf{Nivel 3--4} & \textbf{Explica} & \textbf{Rol} & \textbf{Modelo} \\\midrule
+\textbf{Estudiante} & \textbf{Gestos} & \textbf{Rol en el modelo} & \textbf{Explica} & \textbf{Prompt de video} & \textbf{Bloque redactado} & \textbf{Ficha subida}\\\midrule
 \dots & & & & & & \\\bottomrule
 \end{tabularx}
 
 \smallskip
-\textcolor{gris}{Nivel 1: entrenó y probó el modelo de gestos. Nivel 2: entrenó el modelo de objetos. Nivel 3--4: encontró una falla y la mejoró con más fotos. Explica: responde con sus palabras qué son datos, entrenamiento y modelo. Rol: cumplió su rol en el modelo del equipo. Modelo: el equipo exportó su modelo y tiene el enlace.}
+\textcolor{gris}{Gestos: entrenó y probó el modelo. Rol en el modelo: cumplió su rol en el modelo del equipo. Explica: responde con sus palabras qué son datos, entrenamiento y modelo. Prompt de video: participó en el prompt del equipo con los elementos de la fórmula. Bloque redactado: escribió su bloque de la ficha. Ficha subida: el equipo subió el Avance 4 con los bloques 1 a 5.}
 
 \medskip
 \noindent\begin{tabularx}{\textwidth}{@{}p{2.6cm}XXX@{}}\toprule
 \textbf{Criterio} & \textbf{Inicial} & \textbf{En proceso} & \textbf{Logrado}\\\midrule
-Datos & Pocas fotos y todas iguales. & Bastantes fotos, poco variadas. & Fotos suficientes y variadas en fondo, luz y ángulo.\\
-Prueba & No prueba el modelo. & Lo prueba con casos fáciles. & Lo prueba con casos difíciles y anota fallas.\\
-Mejora & No cambia nada. & Agrega fotos sin revisar dónde falla. & Agrega fotos donde falla y compara antes y después.\\\bottomrule
+Modelo & Pocas fotos y todas iguales. & Fotos suficientes, poco variadas. & Fotos variadas, probado con casos nuevos y enlace funcionando.\\
+Prompt de video & Solo nombra el sujeto. & Incluye sujeto, acción y escena. & Incluye los seis elementos y una sola acción clara.\\
+Ficha & Bloques incompletos o sin numerar. & Bloques completos, algunos sin fuente. & Bloques 1 a 5 completos, numerados, con fuentes y sin datos personales.\\\bottomrule
 \end{tabularx}
 \normalsize
 
 \section{Recursos y preparación previa}
 \begin{itemize}
-\item Presentación: PDF de 20 diapositivas, proyector y cable o adaptador probados.
-\item Demostración: unas 15 fotos de cada una de tres plantas de Morona Santiago, en carpetas separadas, y dos o tres fotos extra de cada planta para probar.
-\item Objetos para los modelos de equipo: botellas plásticas, papeles, cáscaras u hojas, frutas verdes y maduras, para los equipos que no traigan los suyos.
-\item Herramientas: comprobar en la red del aula que Teachable Machine abre, que el navegador tiene permiso para usar la cámara y que «Subir mi modelo» genera un enlace.
+\item Presentación: PDF de 17 diapositivas, proyector y cable o adaptador probados.
+\item Demostración de Teachable Machine: unas 15 fotos de cada una de tres plantas de Morona Santiago y dos o tres fotos extra para probar.
+\item Objetos para los modelos de equipo: botellas plásticas, papeles, cáscaras u hojas, frutas verdes y maduras.
+\item Herramienta de video: el instructor elige una herramienta de texto a video que dé créditos gratuitos (por ejemplo Kling, Hailuo o Dreamina) o usa una cuenta propia de pago. Antes de la clase comprueba cuántos videos puede generar, cuánto tarda cada uno y si funcionan en la red del aula; genera dos o tres videos de ejemplo y los guarda por si la herramienta falla en clase.
+\item Medio para recibir los prompts de video: definir uno antes de la clase (por ejemplo, un foro de Moodle o un grupo de mensajería).
+\item Moodle: sección Proyecto final con los avances 1 a 4 visibles y los equipos creados como grupos.
+\item Herramientas: comprobar que Teachable Machine abre, que el navegador puede usar la cámara y que «Subir mi modelo» genera un enlace.
 \item Asistente técnico: lista de cotejo con los nombres de los estudiantes agrupados por equipo.
 \end{itemize}
 
 \section{Responsabilidades}
 \noindent\begin{tabularx}{\dimexpr\textwidth-4pt\relax}{@{}p{3cm}X@{}}\toprule
-\textbf{Instructor} & Dirige el juego, la explicación, la demostración y «¿Por qué falló?»; comenta los modelos y las ideas de los equipos.\\
-\textbf{Asistente técnico} & Resuelve problemas de cámara y acceso, controla los tiempos, recorre el aula, completa la lista de cotejo y anota el estado de los proyectos.\\
-\textbf{Estudiantes} & Juegan a adivinar la regla, entrenan y mejoran modelos, prueban los de otros equipos y escriben cómo la IA ayudaría a su proyecto.\\\bottomrule
+\textbf{Instructor} & Dirige el juego, la demostración y el bloque de video; genera los videos con los prompts de los equipos; revisa las fichas y da la retroalimentación.\\
+\textbf{Asistente técnico} & Resuelve problemas de cámara, acceso y Moodle; controla los tiempos; revisa las fichas con los equipos; completa la lista de cotejo y anota el estado de los proyectos.\\
+\textbf{Estudiantes} & Juegan a adivinar la regla, entrenan modelos, escriben el prompt de video del equipo y completan su ficha del proyecto.\\\bottomrule
 \end{tabularx}
 
 \section{Contingencias}
 \begin{itemize}
-\item El computador no tiene cámara o el navegador la bloquea: trabajar en parejas con el computador de un compañero, o tomar las fotos con el celular, subirlas a Google Drive y cargarlas con «Subir» en Teachable Machine.
-\item «Subir mi modelo» no funciona: el equipo guarda capturas de pantalla de las pruebas y descarga el proyecto como archivo con «Guardar proyecto en mi equipo».
-\item El entrenamiento tarda mucho: usar menos fotos por clase o cerrar otras pestañas.
+\item El computador no tiene cámara o el navegador la bloquea: trabajar con el computador de un compañero, o tomar las fotos con el celular, subirlas a Google Drive y cargarlas con «Subir» en Teachable Machine.
+\item «Subir mi modelo» no funciona: guardar capturas de las pruebas y descargar el proyecto con «Guardar proyecto en mi equipo»; en el bloque 5 se suben las capturas.
+\item La herramienta de video falla o se acaban los créditos: mostrar los videos generados antes de la clase y comentar los prompts de los equipos sin generarlos.
+\item Moodle no carga o un equipo no puede subir: dejar la ficha en el documento compartido y subirla después de la clase.
 \item Ritmo más rápido o más lento de lo previsto: ver «Ajuste del tiempo».
-\item Grupo distraído: acortar la actividad en curso, pasar al momento de compartir y pedir a quien se distrae que muestre su modelo.
-\item Privacidad: los modelos de gestos usan la cara y las manos de los estudiantes; no se sube ni se comparte ningún modelo con caras, y en los modelos del proyecto la cámara apunta solo a objetos.
+\item Privacidad: los modelos de gestos usan las manos y la cara de los estudiantes; no se suben ni se comparten. En los modelos del proyecto la cámara apunta solo a objetos, y los prompts de video no incluyen personas reales.
 \end{itemize}
 \end{document}
