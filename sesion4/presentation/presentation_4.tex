@@ -66,9 +66,9 @@
 % Portada.
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{190}{650}{30}{36}{IA que aprende y crea video}
-    \mentinode{55}{440}{620}{11}{16}{Entrenamos un modelo, creamos videos con IA y completamos la ficha del proyecto.}
-    \imagen{portada-aprende.png}{700}{300}{640}{400}
+    \mentinode{54}{190}{650}{30}{36}{IA que crea video}
+    \mentinode{55}{440}{620}{11}{16}{Herramientas para hacer videos con IA y para mostrar nuestro proyecto.}
+    \imagen{portada-video.png}{700}{300}{640}{400}
   \end{tikzpicture}
 \end{frame}
 
@@ -81,13 +81,13 @@
     \centernode{175}{440}{205}{10}{14}{Avance del proyecto}
     \panel{316}{320}{558}{500}
     \centernode{437}{370}{210}{14}{18}{2}
-    \centernode{437}{440}{205}{10}{14}{Adivina la regla}
+    \centernode{437}{440}{205}{10}{14}{Cómo se crea un video}
     \panel{578}{320}{820}{500}
     \centernode{699}{370}{210}{14}{18}{3}
-    \centernode{699}{440}{205}{10}{14}{Teachable Machine}
+    \centernode{699}{440}{205}{10}{14}{Expertos en video}
     \panel{840}{320}{1082}{500}
     \centernode{961}{370}{210}{14}{18}{4}
-    \centernode{961}{440}{205}{10}{14}{Video con IA}
+    \centernode{961}{440}{205}{10}{14}{Qué herramienta conviene}
     \panel{1102}{320}{1344}{500}
     \centernode{1223}{370}{210}{14}{18}{5}
     \centernode{1223}{440}{205}{10}{14}{Ficha del proyecto}
@@ -107,99 +107,6 @@
   \end{tikzpicture}
 \end{frame}
 
-% Adivina la regla.
-\begin{frame}[plain]
-  \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{200}{1280}{19.5}{24}{Adivina la regla}
-    \mentinode{55}{295}{1280}{9}{14}{En parejas, con cosas de su mesa o su mochila. Sin hablar.}
-    \panel{54}{370}{453}{600}
-    \centernode{254}{425}{359}{11}{15}{1. Separa}
-    \centernode{254}{520}{359}{8}{12}{Pon 10 objetos en dos grupos según una regla secreta.}
-    \panel{499}{370}{899}{600}
-    \centernode{699}{425}{360}{11}{15}{2. Observa}
-    \centernode{699}{520}{360}{8}{12}{Tu pareja mira los grupos sin preguntar nada.}
-    \panel{945}{370}{1344}{600}
-    \centernode{1145}{425}{359}{11}{15}{3. Predice}
-    \centernode{1145}{520}{359}{8}{12}{Le das un objeto nuevo: ¿a qué grupo va?}
-    \mentinode{55}{660}{1280}{8}{11}{Luego cambian de papel. Así aprende una máquina: con ejemplos, no con reglas escritas.}
-  \end{tikzpicture}
-\end{frame}
-
-% Tres palabras.
-\begin{frame}[plain]
-  \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{170}{560}{19.5}{24}{Tres palabras nuevas}
-    \mentinode{55}{310}{560}{9}{14}{\textbf{Datos:} los ejemplos, cada uno con su etiqueta.}
-    \mentinode{55}{410}{560}{9}{14}{\textbf{Entrenamiento:} la máquina busca lo que se repite en cada grupo.}
-    \mentinode{55}{520}{560}{9}{14}{\textbf{Modelo:} lo que aprendió. Sirve para clasificar casos nuevos.}
-    \imagen{datos-entrenamiento-modelo.png}{650}{200}{690}{431}
-  \end{tikzpicture}
-\end{frame}
-
-% Demostración.
-\begin{frame}[plain]
-  \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{200}{1280}{19.5}{24}{¿Qué creen que va a pasar?}
-    \mentinode{55}{295}{1280}{9}{14}{El instructor entrena un modelo con tres plantas de Morona Santiago.}
-    \panel{54}{370}{354}{580}
-    \centernode{204}{420}{260}{11}{15}{1. Fotos}
-    \centernode{204}{505}{260}{8}{12}{Ejemplos de cada planta.}
-    \panel{384}{370}{684}{580}
-    \centernode{534}{420}{260}{11}{15}{2. Entrenar}
-    \centernode{534}{505}{260}{8}{12}{La máquina busca patrones.}
-    \panel{714}{370}{1014}{580}
-    \centernode{864}{420}{260}{11}{15}{3. Probar}
-    \centernode{864}{505}{260}{8}{12}{Una foto que no vio.}
-    \panel{1044}{370}{1344}{580}
-    \centernode{1194}{420}{260}{11}{15}{4. Ajustar}
-    \centernode{1194}{505}{260}{8}{12}{Más fotos donde se equivoca.}
-    \mentinode{55}{640}{1280}{8}{11}{Pocas fotos, siempre el mismo fondo o una sola luz: el modelo se equivoca.}
-  \end{tikzpicture}
-\end{frame}
-
-% Gestos.
-\begin{frame}[plain]
-  \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{200}{1280}{19.5}{24}{Prueba Teachable Machine: gestos}
-    \mentinode{55}{295}{1280}{9}{14}{Entra a teachablemachine.withgoogle.com y elige «Proyecto de imagen». No pide cuenta.}
-    \panel{54}{370}{354}{600}
-    \centernode{204}{420}{260}{11}{15}{1. Clases}
-    \centernode{204}{515}{260}{8}{12}{Pulgar arriba, pulgar abajo y mano abierta.}
-    \panel{384}{370}{684}{600}
-    \centernode{534}{420}{260}{11}{15}{2. Fotos}
-    \centernode{534}{515}{260}{8}{12}{Mantén presionado «Grabar» y mueve un poco la mano.}
-    \panel{714}{370}{1014}{600}
-    \centernode{864}{420}{260}{11}{15}{3. Entrenar}
-    \centernode{864}{515}{260}{8}{12}{Pulsa «Entrenar modelo» y espera.}
-    \panel{1044}{370}{1344}{600}
-    \centernode{1194}{420}{260}{11}{15}{4. Probar}
-    \centernode{1194}{515}{260}{8}{12}{Haz los gestos frente a la cámara.}
-    \mentinode{55}{660}{1280}{8}{11}{¿Con qué gesto se confunde? ¿Qué pasa si cambias la luz o el fondo?}
-  \end{tikzpicture}
-\end{frame}
-
-% Modelo del proyecto.
-\begin{frame}[plain]
-  \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{120}{1280}{19.5}{24}{Un modelo para nuestro proyecto}
-    \mentinode{55}{205}{1280}{9}{14}{En equipo, elijan dos o tres clases relacionadas con su proyecto o con la comunidad.}
-    \panel{54}{260}{1344}{484}
-    \foreach \y in {316,372,428}
-      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
-    \mentinode{80}{273}{230}{9}{13}{\textbf{Fotógrafos}}
-    \mentinode{330}{273}{980}{9}{13}{Dos integrantes toman 20 fotos variadas por clase.}
-    \mentinode{80}{329}{230}{9}{13}{\textbf{Entrenador}}
-    \mentinode{330}{329}{980}{9}{13}{Arma las clases en Teachable Machine y entrena el modelo.}
-    \mentinode{80}{385}{230}{9}{13}{\textbf{Probador}}
-    \mentinode{330}{385}{980}{9}{13}{Lo prueba con casos nuevos e intenta que se equivoque.}
-    \mentinode{80}{441}{230}{9}{13}{\textbf{Documentador}}
-    \mentinode{330}{441}{980}{9}{13}{Anota clases, número de fotos, aciertos y fallas para la ficha.}
-    \mentinode{55}{520}{1280}{8}{14}{Ideas: plástico, papel y orgánico; hoja sana y hoja con manchas; fruta verde y madura.}
-    \mentinode{55}{565}{1280}{8}{14}{Al terminar: «Exportar modelo», «Subir mi modelo» y copien el enlace.}
-    \mentinode{55}{610}{1280}{8}{14}{Equipos de cuatro: el documentador también prueba.}
-  \end{tikzpicture}
-\end{frame}
-
 % Cómo se hace un video.
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
@@ -213,7 +120,7 @@
     \panel{945}{290}{1344}{520}
     \centernode{1145}{345}{359}{12}{16}{3. Un video}
     \centernode{1145}{440}{359}{9}{13}{Al pasarlos rápido, parece movimiento.}
-    \mentinode{55}{590}{1280}{9}{14}{Por eso los videos generados suelen durar pocos segundos y a veces algo se deforma.}
+    \mentinode{55}{590}{1280}{9}{14}{Por eso los videos generados duran pocos segundos, tardan en hacerse y a veces algo se deforma.}
   \end{tikzpicture}
 \end{frame}
 
@@ -246,7 +153,7 @@
     \foreach \y in {335,385}
       \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
     \mentinode{80}{298}{230}{9}{13}{\textbf{Acción}}
-    \mentinode{330}{298}{980}{9}{13}{¿Qué hace el sujeto? Que sea un solo movimiento simple.}
+    \mentinode{330}{298}{980}{9}{13}{¿Qué hace el sujeto? Un solo movimiento simple.}
     \mentinode{80}{348}{230}{9}{13}{\textbf{Cámara}}
     \mentinode{330}{348}{980}{9}{13}{¿Fija, se acerca, se aleja, sigue al sujeto, vuela por encima?}
     \mentinode{80}{398}{230}{9}{13}{\textbf{Duración}}
@@ -257,21 +164,107 @@
   \end{tikzpicture}
 \end{frame}
 
-% Prompt del equipo.
+% Demostración.
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
-    \mentinode{54}{200}{1280}{19.5}{24}{El prompt de video del equipo}
-    \mentinode{55}{295}{1280}{9}{14}{Escriban un prompt para un video de 5 segundos relacionado con su proyecto.}
-    \panel{54}{370}{453}{590}
-    \centernode{254}{425}{359}{11}{15}{1. Escriban}
-    \centernode{254}{515}{359}{8}{12}{Usen la fórmula. Sin personas reales ni marcas.}
-    \panel{499}{370}{899}{590}
-    \centernode{699}{425}{360}{11}{15}{2. Revisen}
-    \centernode{699}{515}{360}{8}{12}{¿Se entiende qué se mueve y cómo?}
-    \panel{945}{370}{1344}{590}
-    \centernode{1145}{425}{359}{11}{15}{3. Envíen}
-    \centernode{1145}{515}{359}{8}{12}{Compártanlo con el instructor por el medio que indique.}
-    \mentinode{55}{650}{1280}{8}{11}{El instructor genera los mejores. Los veremos al final de la clase.}
+    \mentinode{54}{220}{1280}{19.5}{24}{Mejoremos un prompt de video entre todos}
+    \panel{54}{340}{1344}{430}
+    \centernode{699}{385}{1190}{10}{14}{«Un río de la Amazonía»}
+    \panel{54}{460}{453}{620}
+    \centernode{254}{505}{359}{9}{13}{Ronda 1}
+    \centernode{254}{565}{359}{11}{15}{¿Qué se mueve y cómo?}
+    \panel{499}{460}{899}{620}
+    \centernode{699}{505}{360}{9}{13}{Ronda 2}
+    \centernode{699}{565}{360}{11}{15}{¿Qué hace la cámara?}
+    \panel{945}{460}{1344}{620}
+    \centernode{1145}{505}{359}{9}{13}{Ronda 3}
+    \centernode{1145}{565}{359}{11}{15}{¿Qué estilo y cuánto dura?}
+    \mentinode{55}{660}{1280}{8}{11}{El instructor lo genera. Mientras esperamos, seguimos con la clase.}
+  \end{tikzpicture}
+\end{frame}
+
+% Tipos de herramientas.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Cuatro formas de hacer video con IA}
+    \panel{54}{290}{354}{520}
+    \centernode{204}{345}{260}{11}{15}{Texto a video}
+    \centernode{204}{440}{260}{8}{12}{Escribes el prompt y la IA crea el clip.}
+    \panel{384}{290}{684}{520}
+    \centernode{534}{345}{260}{11}{15}{Imagen a video}
+    \centernode{534}{440}{260}{8}{12}{Subes una imagen y la IA la anima.}
+    \panel{714}{290}{1014}{520}
+    \centernode{864}{345}{260}{11}{15}{Video explicativo}
+    \centernode{864}{440}{260}{8}{12}{La IA arma un video con narración a partir de tus notas.}
+    \panel{1044}{290}{1344}{520}
+    \centernode{1194}{345}{260}{11}{15}{Edición con IA}
+    \centernode{1194}{440}{260}{8}{12}{Unes clips, agregas voz y subtítulos automáticos.}
+    \mentinode{55}{590}{1280}{9}{14}{Casi todas tienen límites gratuitos: pocos créditos por día, clips cortos o marca de agua.}
+  \end{tikzpicture}
+\end{frame}
+
+% Expertos en video.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{120}{1280}{19.5}{24}{Expertos en video}
+    \mentinode{55}{205}{1280}{9}{14}{En tu equipo, cada uno prueba una herramienta distinta y crea uno o dos clips del proyecto.}
+    \panel{54}{255}{1344}{505}
+    \foreach \y in {305,355,405,455}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{268}{200}{9}{12}{\textbf{Kling}}
+    \mentinode{290}{268}{300}{7.5}{12}{\textcolor{azul}{kling.ai}}
+    \mentinode{600}{268}{720}{8.5}{12}{Texto o imagen a video.}
+    \mentinode{80}{318}{200}{9}{12}{\textbf{Hailuo}}
+    \mentinode{290}{318}{300}{7.5}{12}{\textcolor{azul}{hailuoai.video}}
+    \mentinode{600}{318}{720}{8.5}{12}{Texto o imagen a video.}
+    \mentinode{80}{368}{200}{9}{12}{\textbf{Dreamina}}
+    \mentinode{290}{368}{300}{7.5}{12}{\textcolor{azul}{dreamina.capcut.com}}
+    \mentinode{600}{368}{720}{8.5}{12}{Texto o imagen a video.}
+    \mentinode{80}{418}{200}{9}{12}{\textbf{NotebookLM}}
+    \mentinode{290}{418}{300}{7.5}{12}{\textcolor{azul}{notebooklm.google.com}}
+    \mentinode{600}{418}{720}{8.5}{12}{Resumen en video con las notas del proyecto.}
+    \mentinode{80}{468}{200}{9}{12}{\textbf{Canva}}
+    \mentinode{290}{468}{300}{7.5}{12}{\textcolor{azul}{canva.com}}
+    \mentinode{600}{468}{720}{8.5}{12}{Anima la portada o arma un video con plantillas.}
+    \mentinode{55}{530}{1280}{8}{14}{Equipos de cuatro: dejen fuera Canva. Usen el prompt del equipo o animen la portada que hicieron.}
+    \mentinode{55}{575}{1280}{8}{14}{Mientras se genera el clip, anoten lo que pide la tabla de la siguiente diapositiva.}
+  \end{tikzpicture}
+\end{frame}
+
+% Qué anotar.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Mientras esperas, anota}
+    \panel{54}{290}{1344}{514}
+    \foreach \y in {346,402,458}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{303}{230}{9}{13}{\textbf{Cuenta}}
+    \mentinode{330}{303}{980}{9}{13}{¿Pidió crear una cuenta? ¿Se pudo entrar con Google?}
+    \mentinode{80}{359}{230}{9}{13}{\textbf{Créditos}}
+    \mentinode{330}{359}{980}{9}{13}{¿Cuántos videos gratis permite? ¿Por día o una sola vez?}
+    \mentinode{80}{415}{230}{9}{13}{\textbf{Espera}}
+    \mentinode{330}{415}{980}{9}{13}{¿Cuántos minutos tardó el clip?}
+    \mentinode{80}{471}{230}{9}{13}{\textbf{Resultado}}
+    \mentinode{330}{471}{980}{9}{13}{¿Tiene marca de agua? ¿Hizo lo que pedía el prompt?}
+    \mentinode{55}{560}{1280}{9}{14}{Luego enseña al equipo tu clip y lo que anotaste, en dos minutos.}
+  \end{tikzpicture}
+\end{frame}
+
+% Tabla del grupo.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{¿Qué herramienta conviene?}
+    \mentinode{55}{295}{1280}{9}{14}{Los expertos de cada herramienta cuentan lo que anotaron. Completamos juntos la tabla en la pizarra.}
+    \panel{54}{370}{453}{580}
+    \centernode{254}{425}{359}{11}{15}{La más fácil}
+    \centernode{254}{505}{359}{8}{12}{Menos pasos y sin cuenta nueva.}
+    \panel{499}{370}{899}{580}
+    \centernode{699}{425}{360}{11}{15}{La de mejor resultado}
+    \centernode{699}{505}{360}{8}{12}{La que más se parece al prompt.}
+    \panel{945}{370}{1344}{580}
+    \centernode{1145}{425}{359}{11}{15}{La que más rinde}
+    \centernode{1145}{505}{359}{8}{12}{Más videos gratis por día.}
+    \mentinode{55}{640}{1280}{8}{11}{Cada equipo elige la herramienta que usará para el video de su proyecto.}
   \end{tikzpicture}
 \end{frame}
 
@@ -279,7 +272,7 @@
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
     \mentinode{54}{110}{1280}{19.5}{24}{Completemos la ficha del proyecto}
-    \mentinode{55}{190}{1280}{9}{14}{En Moodle, sección Proyecto final. Hoy completamos los bloques 1 a 5.}
+    \mentinode{55}{190}{1280}{9}{14}{En Moodle, sección Proyecto final, tarea Avance 4.}
     \panel{54}{235}{1344}{495}
     \foreach \y in {287,339,391,443}
       \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
@@ -291,10 +284,10 @@
     \mentinode{450}{352}{860}{9}{13}{Datos, entrevistas y observaciones, con su fuente.}
     \mentinode{80}{404}{350}{9}{13}{\textbf{4. Nuestra solución}}
     \mentinode{450}{404}{860}{9}{13}{Cómo podría ayudar la IA a resolver el problema.}
-    \mentinode{80}{456}{350}{9}{13}{\textbf{5. Prototipo}}
-    \mentinode{450}{456}{860}{9}{13}{Enlace del modelo de hoy, clases, fotos, un acierto y una falla.}
+    \mentinode{80}{456}{350}{9}{13}{\textbf{6. Imagen y video}}
+    \mentinode{450}{456}{860}{9}{13}{Portada, reel y el mejor clip de hoy, con su herramienta.}
     \mentinode{55}{520}{1280}{8}{14}{Cada integrante redacta un bloque en un documento compartido del equipo.}
-    \mentinode{55}{565}{1280}{8}{14}{Uno de ustedes lo sube en la tarea Avance 4. Si faltan avances anteriores, súbanlos también.}
+    \mentinode{55}{565}{1280}{8}{14}{Uno de ustedes lo sube en Avance 4. Si faltan avances anteriores, súbanlos también.}
   \end{tikzpicture}
 \end{frame}
 
@@ -311,8 +304,8 @@
     \mentinode{330}{339}{980}{9}{13}{Cada dato dice de dónde salió.}
     \mentinode{80}{395}{230}{9}{13}{\textbf{Privacidad}}
     \mentinode{330}{395}{980}{9}{13}{Sin nombres, teléfonos ni fotos de personas entrevistadas.}
-    \mentinode{80}{451}{230}{9}{13}{\textbf{Enlace}}
-    \mentinode{330}{451}{980}{9}{13}{Abran el enlace del modelo en una ventana privada: ¿funciona?}
+    \mentinode{80}{451}{230}{9}{13}{\textbf{Video}}
+    \mentinode{330}{451}{980}{9}{13}{El clip dice «Hecho con IA» y no muestra personas reales.}
     \mentinode{80}{507}{230}{9}{13}{\textbf{IA}}
     \mentinode{330}{507}{980}{9}{13}{Indiquen qué partes hicieron con ayuda de la IA.}
     \mentinode{55}{590}{1280}{8}{14}{El instructor y el asistente revisan la ficha de cada equipo durante este bloque.}
@@ -323,10 +316,10 @@
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
     \mentinode{54}{220}{1280}{19.5}{24}{Muestra}
-    \mentinode{55}{330}{1280}{10}{15}{Veamos los videos que generó el instructor con sus prompts.}
-    \mentinode{55}{410}{1280}{9}{14}{\textbullet\ ¿El video hizo lo que pedía el prompt?}
-    \mentinode{55}{470}{1280}{9}{14}{\textbullet\ ¿Qué cambiarían en el prompt?}
-    \mentinode{55}{560}{1280}{9}{14}{Luego, tres equipos muestran su ficha del proyecto.}
+    \mentinode{55}{330}{1280}{10}{15}{Cada equipo muestra su mejor clip y dice con qué herramienta lo hizo.}
+    \mentinode{55}{410}{1280}{9}{14}{\textbullet\ ¿El clip hizo lo que pedía el prompt?}
+    \mentinode{55}{470}{1280}{9}{14}{\textbullet\ ¿Qué cambiarían para la próxima vez?}
+    \mentinode{55}{560}{1280}{9}{14}{También vemos el video que generó el instructor al inicio.}
   \end{tikzpicture}
 \end{frame}
 
@@ -334,14 +327,14 @@
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
     \mentinode{54}{170}{1280}{19.5}{24}{Antes de salir}
-    \mentinode{55}{270}{1280}{9}{14}{Ronda final: tres cosas que aprendimos hoy.}
+    \mentinode{55}{270}{1280}{9}{14}{Ronda final: ¿qué herramienta de video recomendarían a otro colegio y por qué?}
     \mentinode{54}{360}{1280}{14}{18}{Para la próxima semana}
     \panel{54}{430}{661}{600}
     \centernode{358}{470}{567}{11}{15}{Ficha del proyecto}
     \centernode{358}{545}{567}{9}{13}{Completen en Moodle los bloques que quedaron pendientes.}
     \panel{737}{430}{1344}{600}
-    \centernode{1041}{470}{567}{11}{15}{Modelo}
-    \centernode{1041}{545}{567}{9}{13}{Mejoren su modelo con más fotos y actualicen el enlace en el bloque 5.}
+    \centernode{1041}{470}{567}{11}{15}{Video del proyecto}
+    \centernode{1041}{545}{567}{9}{13}{Con la herramienta elegida, generen dos o tres clips más para el reel final.}
   \end{tikzpicture}
 \end{frame}
 
@@ -349,21 +342,21 @@
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
     \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Si hay tiempo}}
-    \mentinode{54}{200}{1280}{19.5}{24}{Rompe tu modelo}
-    \mentinode{55}{295}{1280}{9}{14}{Busca cuándo se equivoca el modelo de tu equipo y agrega fotos para corregirlo.}
+    \mentinode{54}{200}{1280}{19.5}{24}{Une tus clips}
+    \mentinode{55}{295}{1280}{9}{14}{En CapCut del celular, sin iniciar sesión, junten los clips del equipo en un solo video.}
     \panel{54}{370}{354}{580}
-    \centernode{204}{420}{260}{11}{15}{Otro fondo}
-    \centernode{204}{505}{260}{8}{12}{Pon el objeto sobre otra superficie.}
+    \centernode{204}{420}{260}{11}{15}{1. Clips}
+    \centernode{204}{505}{260}{8}{12}{Agrega los clips del equipo.}
     \panel{384}{370}{684}{580}
-    \centernode{534}{420}{260}{11}{15}{Poca luz}
-    \centernode{534}{505}{260}{8}{12}{Aléjate de la ventana.}
+    \centernode{534}{420}{260}{11}{15}{2. Voz}
+    \centernode{534}{505}{260}{8}{12}{Agrega la locución de la sesión pasada.}
     \panel{714}{370}{1014}{580}
-    \centernode{864}{420}{260}{11}{15}{Otra mano}
-    \centernode{864}{505}{260}{8}{12}{Que otra persona sostenga el objeto.}
+    \centernode{864}{420}{260}{11}{15}{3. Subtítulos}
+    \centernode{864}{505}{260}{8}{12}{Usa los subtítulos automáticos.}
     \panel{1044}{370}{1344}{580}
-    \centernode{1194}{420}{260}{11}{15}{Algo parecido}
-    \centernode{1194}{505}{260}{8}{12}{Un objeto que se parezca pero no sea.}
-    \mentinode{55}{640}{1280}{8}{11}{Entrena otra vez: ¿ahora acierta?}
+    \centernode{1194}{420}{260}{11}{15}{4. Cierre}
+    \centernode{1194}{505}{260}{8}{12}{Nombre del proyecto y «Hecho con IA».}
+    \mentinode{55}{640}{1280}{8}{11}{Exporten y guarden el video para la ficha.}
   \end{tikzpicture}
 \end{frame}
 

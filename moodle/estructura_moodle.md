@@ -9,7 +9,7 @@ Cada sesión es una sección de Moodle cuyo nombre es el tema de la sesión, esc
 | Sesión 1 | ¿Qué es la inteligencia artificial? |
 | Sesión 2 | ¿Cómo pedirle ayuda a la IA? |
 | Sesión 3 | ¿Cómo crea imágenes, audio y video la IA? |
-| Sesión 4 | ¿Cómo aprende una máquina y cómo crea un video? |
+| Sesión 4 | ¿Qué herramientas hay para crear video con IA? |
 
 Dentro de cada sección van los mismos elementos y en este orden:
 
@@ -75,7 +75,7 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 | 1 | 1 | 1, 2 y 3 | Nombre provisional, problema e información recolectada. |
 | 2 | 2 | 3 | Respuestas a las preguntas pendientes, con fuente. Opcional: podcast de NotebookLM en .mp3. |
 | 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
-| 4 | 4 | 1 a 5 | Ficha completa hasta el prototipo, en clase: incluye el enlace del modelo de Teachable Machine. |
+| 4 | 4 | 1 a 4 y 6 | Ficha actualizada en clase y el mejor clip de video del proyecto, con su herramienta y prompt. |
 | 5 | 5 | 4 y 5 | Idea de automatización o chatbot para el proyecto. |
 | 6 | 6 | 2 y 4 | Problema en una oración y solución elegida (ficha de diseño). |
 | 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
@@ -111,12 +111,12 @@ Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos
 
 **Instrucciones de Avance 4** (se completa en clase, en la sesión 4):
 
-> Completen o actualicen los bloques 1 a 5 de su ficha. Escriban el número del bloque antes de cada respuesta.
+> Completen o actualicen estos bloques de su ficha. Escriban el número del bloque antes de cada respuesta.
 > **Bloque 1.** Nombre del proyecto, integrantes y logo.
 > **Bloque 2.** Qué problema quieren resolver y a quién afecta.
 > **Bloque 3.** Lo que averiguaron, con la fuente de cada dato.
 > **Bloque 4.** Cómo podría ayudar la IA a resolver el problema, en tres o cuatro frases.
-> **Bloque 5.** El enlace del modelo de Teachable Machine, las clases que usaron, cuántas fotos tenía cada una y una captura de una prueba que acertó y otra que falló.
+> **Bloque 6.** El mejor clip de video de la sesión, la herramienta con la que lo hicieron y el prompt que usaron.
 >
 > Indiquen qué partes hicieron con ayuda de la IA y no incluyan datos personales de las personas entrevistadas.
 
@@ -213,30 +213,30 @@ Dejé la plantilla en la introducción para que puedan copiarla después de clas
 
 ---
 
-## ¿Cómo aprende una máquina y cómo crea un video? (sesión 4)
+## ¿Qué herramientas hay para crear video con IA? (sesión 4)
 
 | Orden | Elemento | Tipo | Configuración |
 |---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
-| 2 | Video: ¿cómo aprende una máquina? | URL | Ver criterios abajo. |
+| 2 | Video: ¿cómo crea video la IA? | URL | Ver criterios abajo. |
 | 3 | Presentación de la sesión 4 | Archivo | `sesion4/presentation/presentation_4.pdf` |
 | 4 | Plan de la sesión 4 | Archivo, **oculto** | `sesion4/plan/plan_sesion_4.pdf` (incluye la lista de cotejo). |
 
-Esta sesión no tiene tarea individual. En clase, cada equipo completa la ficha del proyecto en la tarea Avance 4 de la sección Proyecto final.
+Esta sesión no tiene tarea individual. En clase, cada equipo completa la ficha del proyecto en la tarea Avance 4 de la sección Proyecto final. Después de la clase, conviene publicar aquí la foto de la tabla comparativa de herramientas que arma el grupo.
 
 **Introducción:**
 
-> En esta sesión entrenamos nuestro propio modelo en Teachable Machine, sin crear cuentas: así veremos cómo aprende una máquina con ejemplos. También veremos cómo crea video la IA, cómo reconocer un video falso y cómo escribir un prompt de video. La última hora es para completar en Moodle la ficha del proyecto de cada equipo.
+> En esta sesión vemos cómo crea video la IA, cómo reconocer un video falso y cómo escribir un prompt de video. Cada integrante de su equipo probará una herramienta distinta para hacer clips de su proyecto, y entre todos compararemos cuál conviene más con cuentas gratuitas. La última hora es para completar en Moodle la ficha del proyecto.
 >
-> **Para traer:** objetos relacionados con su proyecto para fotografiar (por ejemplo, residuos, hojas o frutas) y las notas y piezas de su proyecto.
+> **Para traer:** las notas y piezas de su proyecto (portada, logo, locución).
 >
 > **Fórmula para un prompt de video:**
 > Sujeto + Acción + Escena + Cámara + Estilo + Duración
 
 **Criterios para elegir el video:**
 - En español y de menos de 8 minutos.
-- Explica con ejemplos cotidianos cómo aprende una máquina a partir de datos.
-- Si es posible, muestra Teachable Machine o un clasificador de imágenes sencillo.
+- Explica de forma sencilla cómo la IA genera video a partir de texto o imágenes.
+- Si es posible, muestra cómo reconocer videos falsos.
 
 ---
 
