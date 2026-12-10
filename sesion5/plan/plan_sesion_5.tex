@@ -1,0 +1,180 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}\setsansfont{DejaVu Sans}
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{array,tabularx,longtable,booktabs,enumitem,xcolor,hyperref,fancyhdr,lastpage}
+\usepackage[most]{tcolorbox}
+\definecolor{azul}{HTML}{224765}\definecolor{claro}{HTML}{F0F4F7}\definecolor{gris}{HTML}{4F5C68}
+\hypersetup{colorlinks=true,linkcolor=azul,urlcolor=azul}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small IA Total | Sesión 5}\fancyhead[R]{\small Guía de actividades}\fancyfoot[C]{\small \thepage\ de \pageref{LastPage}}\setlength{\headheight}{14pt}
+\newtcolorbox{actividad}[1]{breakable,colback=claro,colframe=azul,title=\textbf{#1},fonttitle=\sffamily,boxrule=.5pt}
+\newcommand{\diapos}[1]{\textcolor{gris}{\small\textsf{Diapositivas: #1}}\par}
+\begin{document}
+\begin{center}
+{\Huge\sffamily\bfseries Plan de actividades: sesión 5}\\[6pt]
+{\Large IA para estudiar}\\[5pt]
+{\large Programa IA Total | San Juan Bosco, Morona Santiago}\\[8pt]
+{\small Guía para coordinación entre instructor y asistente técnico | Versión 1.0 | Diciembre de 2026}
+\end{center}
+\begin{actividad}{Alcance del documento}
+Esta guía indica qué actividades realizar, cuándo, con qué materiales y cómo participan los estudiantes. No establece las palabras del instructor ni sustituye sus explicaciones. La sesión trata sobre cómo usar NotebookLM para estudiar con el material escolar de cada estudiante: preguntar sobre sus apuntes, prepararse para una prueba y hacer presentaciones. En la última parte, cada equipo usa la misma herramienta con la información de su proyecto final y sube el Avance 5 en Moodle.
+\end{actividad}
+
+\section{Datos y objetivos}
+\noindent\begin{tabularx}{\textwidth}{@{}p{3.3cm}X@{}}\toprule
+\textbf{Grupo} & 40--50 estudiantes de bachillerato, cada uno con computador y celular conectados a internet; equipos de proyecto final de 4--5 integrantes.\\
+\textbf{Duración} & 240 minutos presenciales, con una pausa de 15 minutos.\\
+\textbf{Tema} & IA para estudiar: diferencia entre un chatbot y un asistente que responde solo con las fuentes que uno le da; cómo subir apuntes, libros y guías a NotebookLM; preguntas para estudiar; tarjetas y cuestionarios; resúmenes en audio, mapas mentales y presentaciones; uso responsable de la IA en los estudios.\\
+\textbf{Materiales} & Presentación PDF (17 diapositivas y 1 opcional); material escolar de cada estudiante (cuadernos, libros, guías o copias de una materia con prueba próxima); cuaderno de demostración del instructor preparado con anticipación; NotebookLM en el computador y en el celular; Moodle; lista de cotejo (sección 4).\\
+\textbf{Productos} & Por estudiante: un cuaderno de NotebookLM con su material, preguntas respondidas con citas, un cuestionario o tarjetas y un material de estudio (audio, mapa mental o presentación). Por equipo: cuaderno del proyecto y Avance 5 en Moodle.\\\bottomrule
+\end{tabularx}
+
+\medskip
+Al terminar, los estudiantes podrán explicar en qué se diferencia NotebookLM de un chatbot; convertir su material escolar en fuentes de un cuaderno; hacer preguntas para estudiar y comprobar cada respuesta con su cita; prepararse para una prueba con tarjetas y cuestionarios; generar una presentación como borrador y revisarla; y distinguir cuándo la IA ayuda a aprender y cuándo lo reemplaza.
+
+\section{Cronograma general}
+\small
+\begin{longtable}{@{}p{2.0cm}p{1.1cm}p{5.2cm}p{5.6cm}@{}}
+\toprule \textbf{Minutos} & \textbf{Dur.} & \textbf{Bloque} & \textbf{Modalidad}\\\midrule\endhead
+00--05 & 5 & Inicio & Diapositivas 1--2. Objetivo y agenda.\\
+05--25 & 20 & Avance del proyecto final & Diapositiva 3. Cada equipo, 90 segundos y una pregunta.\\
+25--35 & 10 & ¿Cómo estudias? Chatbot y NotebookLM & Diapositivas 4--5. Votación a mano alzada y explicación.\\
+35--50 & 15 & Fuentes y demostración & Diapositivas 6--7. Demostración construida con el grupo.\\
+50--85 & 35 & Mi cuaderno de estudio & Diapositivas 8--9. Individual.\\
+85--100 & 15 & Tarjetas y cuestionario & Diapositiva 10. Individual.\\
+100--115 & 15 & Pausa & ---\\
+115--135 & 20 & Explícaselo a la IA & Diapositiva 11. Individual.\\
+135--165 & 30 & Aprende de otra forma & Diapositivas 12--13. Individual y en equipo.\\
+165--175 & 10 & ¿Te ayuda o te reemplaza? & Diapositiva 14. Todo el grupo.\\
+175--225 & 50 & Cuaderno del proyecto y Avance 5 & Diapositivas 15--16. En equipos.\\
+225--240 & 15 & Cierre y tarea & Diapositiva 17.\\
+--- & --- & Si hay tiempo & Diapositiva 18. Buscar más fuentes para el proyecto.\\\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Desarrollo de la sesión}
+\subsection{00--05 | Inicio}
+\diapos{1--2.}
+Presentar el objetivo y la agenda. Cada estudiante deja a mano el material escolar que trajo; los equipos se sientan juntos.
+
+\subsection{05--25 | Avance del proyecto final}
+\diapos{3.}
+Cada equipo cuenta en 90 segundos qué subió a la ficha la sesión pasada y qué le falta. Al terminar, el equipo siguiente le hace una pregunta. El asistente controla el tiempo; el instructor anota el estado de cada proyecto.
+
+\subsection{25--35 | ¿Cómo estudias? Chatbot y NotebookLM}
+\diapos{4--5.}
+\begin{enumerate}
+\item 25--29 (diapositiva 4). El instructor lee cinco formas de estudiar para una prueba (releer el cuaderno, hacer resúmenes, que alguien les tome preguntas, ver videos, estudiar la noche anterior) y los estudiantes levantan la mano en las que usan. Se anuncia que hoy harán todo eso con su propio material.
+\item 29--35 (diapositiva 5). Un chatbot como ChatGPT o Gemini responde con lo que aprendió de internet y puede inventar datos, como vieron en la sesión 2. NotebookLM responde solo con las fuentes que uno sube y cada respuesta trae citas numeradas que llevan al párrafo original. Aun así se revisa: puede leer mal una foto borrosa o entender mal una página.
+\end{enumerate}
+
+\subsection{35--50 | Fuentes y demostración}
+\diapos{6--7.}
+\begin{enumerate}
+\item 35--40 (diapositiva 6): qué se puede subir como fuente: fotos de páginas tomadas con el celular, PDF o documentos de Google, páginas web o videos de YouTube, y texto copiado. Un cuaderno por materia.
+\item 40--50 (diapositiva 7). El instructor abre un cuaderno nuevo, sube dos o tres fotos de un tema de bachillerato y pregunta al grupo qué quieren saber. Escribe la pregunta, hace clic en una cita para mostrar de dónde salió la respuesta y genera unas tarjetas de estudio.
+\end{enumerate}
+
+\subsection{50--85 | Mi cuaderno de estudio}
+\diapos{8--9.}
+\begin{enumerate}
+\item 50--60 (diapositiva 8): cada estudiante elige la materia de su próxima prueba, fotografía de tres a seis páginas de su material y crea un cuaderno en notebooklm.google.com con esas fotos. Puede tomar las fotos desde el celular, en la aplicación o en el navegador, y seguir en el computador con la misma cuenta de Google.
+\item 60--85 (diapositiva 9): hace al menos cuatro preguntas de la tabla (resumen, explicar, comparar y posibles preguntas de prueba) y revisa la cita de al menos una respuesta. Las preguntas usan la fórmula de la sesión 2.
+\end{enumerate}
+El instructor y el asistente recorren el aula y ayudan a subir las fotos.
+
+\subsection{85--100 | Tarjetas y cuestionario}
+\diapos{10.}
+Cada estudiante genera en el panel Studio unas tarjetas y un cuestionario de su material, los repasa y anota en qué falló. Si la función no aparece en su cuenta, le pide al chat del cuaderno: «Hazme 5 preguntas de opción múltiple sobre mis fuentes, sin darme las respuestas».
+
+\subsection{100--115 | Pausa}
+
+\subsection{115--135 | Explícaselo a la IA}
+\diapos{11.}
+Cada estudiante toma dos preguntas del cuestionario que falló o que le costaron. Sin mirar sus apuntes, escribe en el chat del cuaderno cómo las explicaría con sus palabras y pide: «Según mis fuentes, ¿qué está bien en mi explicación, qué está mal y qué me falta?». Corrige su explicación con lo que le diga y la vuelve a escribir. Al final, dos o tres voluntarios leen al grupo su explicación antes y después.
+
+\subsection{135--165 | Aprende de otra forma}
+\diapos{12--13.}
+\begin{enumerate}
+\item 135--155 (diapositiva 12). Dentro de cada equipo, cada integrante genera con su material un formato distinto del panel Studio: resumen en audio, mapa mental, presentación, infografía o resumen en video. Mientras se genera, sigue preguntando en el chat. Al final, un voluntario por formato lo proyecta al grupo y dice si lo usaría para estudiar.
+\item 155--165 (diapositiva 13), presentaciones: quien hizo la presentación la muestra a todo el grupo. El instructor explica que es un borrador: se revisa cada diapositiva contra las fuentes, se descarga y se ajusta en Google Slides, y se practica pidiéndole al chat las preguntas que podría hacer el profesor.
+\end{enumerate}
+
+\subsection{165--175 | ¿Te ayuda o te reemplaza?}
+\diapos{14.}
+El instructor lee situaciones (pedir que te explique lo que no entendiste, entregar el resumen sin leerlo, ponerte a prueba antes del examen, presentar las diapositivas tal como salieron, creer una respuesta sin revisar la cita) y el grupo vota a mano alzada si la IA ayuda a aprender o hace el trabajo por uno. Conclusión: la IA sirve para estudiar cuando uno sigue pensando y comprueba.
+
+\subsection{175--225 | Cuaderno del proyecto y Avance 5}
+\diapos{15--16.}
+\begin{enumerate}
+\item 175--205 (diapositiva 15): cada equipo crea un cuaderno con la información de su proyecto: el texto de su ficha copiado de Moodle, las fuentes que usaron y las notas de entrevistas sin nombres ni teléfonos. Le preguntan qué datos no tienen fuente y qué preguntas les haría el público en la Feria, y generan una infografía o un resumen en audio del proyecto.
+\item 205--225 (diapositiva 16): suben el Avance 5 en la sección Proyecto final: bloque 3 revisado, preguntas de la Feria con sus respuestas en el bloque 4 y la infografía o el audio en el bloque 6. Los equipos con bloques pendientes de avances anteriores los completan. El instructor y el asistente revisan las entregas.
+\end{enumerate}
+
+\subsection{225--240 | Cierre y tarea}
+\diapos{17.}
+\begin{enumerate}
+\item 225--232, ronda final: ¿qué función usarías para tu próxima prueba?
+\item 232--240, tarea: estudiar para una prueba real con su cuaderno y contar la próxima sesión si les sirvió; terminar el Avance 5.
+\end{enumerate}
+
+\subsection{Ajuste del tiempo}
+Si el grupo avanza rápido, se usa la diapositiva opcional: cada equipo usa la búsqueda de fuentes de NotebookLM para encontrar información nueva sobre su problema y revisa si cada página es confiable antes de agregarla. Si avanza lento, «Explícaselo a la IA» se hace con una sola pregunta y en «Aprende de otra forma» se proyectan solo dos formatos; el bloque del proyecto no se recorta.
+
+\section{Evaluación}
+La evaluación usa dos fuentes:
+\begin{enumerate}
+\item La lista de cotejo, que el asistente completa mientras recorre el aula. Cada casilla se marca con {\sffamily ✓} (logrado), \textasciitilde\ (en proceso) o se deja vacía.
+\item Lo que produce cada equipo: el cuaderno del proyecto y el Avance 5 en Moodle.
+\end{enumerate}
+
+\medskip
+\footnotesize
+\noindent\begin{tabularx}{\textwidth}{@{}l*{5}{>{\centering\arraybackslash}X}@{}}\toprule
+\textbf{Estudiante} & \textbf{Cuaderno con fuentes} & \textbf{Preguntas y citas} & \textbf{Tarjetas o cuestionario} & \textbf{Formato de estudio} & \textbf{Avance 5}\\\midrule
+\dots & & & & & \\\bottomrule
+\end{tabularx}
+
+\smallskip
+\textcolor{gris}{Cuaderno con fuentes: subió al menos tres páginas legibles de su material. Preguntas y citas: hizo al menos cuatro preguntas y revisó una cita. Tarjetas o cuestionario: generó uno y lo respondió. Formato de estudio: generó un audio, mapa mental, presentación, infografía o video. Avance 5: el equipo subió la entrega.}
+
+\medskip
+\noindent\begin{tabularx}{\textwidth}{@{}p{2.6cm}XXX@{}}\toprule
+\textbf{Criterio} & \textbf{Inicial} & \textbf{En proceso} & \textbf{Logrado}\\\midrule
+Fuentes & Sube pocas páginas o ilegibles. & Sube varias páginas de una materia. & Sube páginas legibles y ordenadas de un mismo tema.\\
+Preguntas & Solo pide un resumen. & Hace preguntas variadas. & Hace preguntas variadas y comprueba las respuestas con sus citas.\\
+Uso responsable & Copia lo que genera la IA. & Revisa algunas respuestas. & Explica con sus palabras lo que estudió y corrige lo que la IA entendió mal.\\\bottomrule
+\end{tabularx}
+\normalsize
+
+\section{Recursos y preparación previa}
+\begin{itemize}
+\item Presentación: PDF de 18 diapositivas, proyector y cable o adaptador probados.
+\item Recordatorio a los estudiantes, por Moodle o WhatsApp, de traer el material de una materia con prueba próxima.
+\item NotebookLM: una semana antes, probar desde la red del aula subir fotos desde el celular, generar tarjetas, cuestionario, resumen en audio, mapa mental, presentación e infografía, y comprobar cuáles aparecen con una cuenta de menor de edad, porque algunas funciones se limitan a mayores de 18.
+\item Instructor: cuaderno de demostración con fotos de un tema de bachillerato y el material de muestra ya generado, por si algo tarda en clase.
+\item Moodle: tarea Avance 5 visible en la sección Proyecto final.
+\item Asistente técnico: lista de cotejo con los nombres de los estudiantes agrupados por equipo.
+\end{itemize}
+
+\section{Responsabilidades}
+\noindent\begin{tabularx}{\dimexpr\textwidth-4pt\relax}{@{}p{3cm}X@{}}\toprule
+\textbf{Instructor} & Explica la diferencia entre un chatbot y NotebookLM, dirige la demostración y la votación, revisa los cuadernos del proyecto y da la retroalimentación.\\
+\textbf{Asistente técnico} & Ayuda a subir fotos y a resolver problemas de acceso a NotebookLM y a Moodle, controla los tiempos, revisa las entregas con los equipos, completa la lista de cotejo y anota el estado de los proyectos.\\
+\textbf{Estudiantes} & Arman su cuaderno de estudio, preguntan y comprueban las citas, se ponen a prueba y explican con sus palabras lo que fallaron, generan un formato de estudio, y completan el cuaderno y el avance del proyecto.\\\bottomrule
+\end{tabularx}
+
+\section{Contingencias}
+\begin{itemize}
+\item Un estudiante no trajo material: usa el libro digital de una materia, una página de un tema escolar o comparte el material de un compañero en su propio cuaderno.
+\item Una función no aparece en la cuenta o se alcanzó el límite diario: se pide lo mismo en el chat del cuaderno (preguntas, resumen, esquema de presentación) o se elige otro formato del panel Studio.
+\item Las fotos salen borrosas o NotebookLM no lee la letra a mano: tomar la foto de frente y con buena luz, o subir la página del libro en lugar del cuaderno.
+\item La generación tarda: dejarla en curso y seguir con las preguntas en el chat.
+\item NotebookLM no funciona en la red del aula: mostrar el cuaderno de demostración preparado y hacer las preguntas y el cuestionario en Gemini con las fotos del material.
+\item Ritmo más rápido o más lento de lo previsto: ver «Ajuste del tiempo».
+\item Privacidad: las fotos no muestran nombres, notas ni caras; en el cuaderno del proyecto no van nombres ni teléfonos de personas entrevistadas.
+\end{itemize}
+\end{document}

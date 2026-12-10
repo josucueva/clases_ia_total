@@ -1,0 +1,390 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setsansfont{Inter 18pt}[BoldFont={Inter 18pt SemiBold}]
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{tikz}
+\graphicspath{{sesion5/presentation/images/}{images/}}
+
+\definecolor{tinta}{HTML}{191A20}
+\definecolor{azul}{HTML}{224765}
+\definecolor{tarjeta}{HTML}{F5F5F5}
+\definecolor{imagenA}{HTML}{D9E1F2}
+\definecolor{imagenB}{HTML}{DDEBE3}
+
+\setbeamercolor{normal text}{fg=tinta,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Coordinates follow the 1398x786 canvas used in session 1.
+\newcommand{\px}[1]{\dimexpr\paperwidth*#1/1398\relax}
+\newcommand{\py}[1]{\dimexpr\paperheight*#1/786\relax}
+\newcommand{\mentinode}[6]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=left]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\centernode}[6]{%
+  \node[anchor=center,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=center]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\panel}[4]{%
+  \fill[tarjeta,rounded corners=5pt]
+    ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    rectangle
+    ([xshift=\px{#3},yshift=-\py{#4}]current page.north west);%
+}
+\newcommand{\flecha}[3]{%
+  \draw[->,line width=1pt] ([xshift=\px{#1},yshift=-\py{#3}]current page.north west) -- ([xshift=\px{#2},yshift=-\py{#3}]current page.north west);%
+}
+% Imagen 8:5 (o la proporción indicada): si el archivo existe se incluye; si no, queda un recuadro de reserva.
+% #1 archivo, #2 x, #3 y, #4 ancho, #5 alto de la reserva (lienzo 1398x786).
+\newcommand{\imagen}[5]{%
+  \IfFileExists{images/#1}{\def\hayimagen{1}}{\IfFileExists{sesion5/presentation/images/#1}{\def\hayimagen{1}}{\def\hayimagen{0}}}%
+  \if\hayimagen1
+    \node[anchor=north west,inner sep=0] at ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      {\includegraphics[width=\px{#4}]{#1}};%
+  \else
+    \fill[imagenB,rounded corners=5pt] ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      rectangle ++(\px{#4},-\py{#5});%
+    \node[anchor=center,text=tinta] at ([xshift=\px{#2}+\px{#4}/2,yshift=-\py{#3}-\py{#5}/2]current page.north west)
+      {\fontsize{8}{10}\selectfont #1};%
+  \fi
+}
+
+\definecolor{revisar}{HTML}{F6DCCB}
+\newcommand{\pt}[2]{([xshift=\px{#1},yshift=-\py{#2}]current page.north west)}
+\newcommand{\caja}[5]{\fill[#5,rounded corners=5pt] \pt{#1}{#2} rectangle \pt{#3}{#4};}
+
+\begin{document}
+
+% Portada.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{190}{650}{30}{36}{IA para estudiar}
+    \mentinode{55}{440}{620}{11}{16}{Convierte tus apuntes en preguntas, pruebas y presentaciones.}
+    \imagen{portada-estudio.png}{700}{300}{640}{400}
+  \end{tikzpicture}
+\end{frame}
+
+% Agenda.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Hoy}
+    \panel{54}{320}{296}{500}
+    \centernode{175}{370}{210}{14}{18}{1}
+    \centernode{175}{440}{205}{10}{14}{Avance del proyecto}
+    \panel{316}{320}{558}{500}
+    \centernode{437}{370}{210}{14}{18}{2}
+    \centernode{437}{440}{205}{10}{14}{Mi cuaderno de estudio}
+    \panel{578}{320}{820}{500}
+    \centernode{699}{370}{210}{14}{18}{3}
+    \centernode{699}{440}{205}{10}{14}{Prepárate para la prueba}
+    \panel{840}{320}{1082}{500}
+    \centernode{961}{370}{210}{14}{18}{4}
+    \centernode{961}{440}{205}{10}{14}{Aprende de otra forma}
+    \panel{1102}{320}{1344}{500}
+    \centernode{1223}{370}{210}{14}{18}{5}
+    \centernode{1223}{440}{205}{10}{14}{Cuaderno del proyecto}
+    \mentinode{55}{590}{1280}{9}{14}{Pausa a la mitad de la clase.}
+  \end{tikzpicture}
+\end{frame}
+
+% Avance.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{150}{560}{19.5}{24}{Avance del proyecto final}
+    \mentinode{55}{330}{560}{10}{15}{En 90 segundos, cada equipo cuenta:}
+    \mentinode{55}{410}{560}{9}{14}{1. Qué subieron a la ficha}
+    \mentinode{55}{470}{560}{9}{14}{2. Qué les falta}
+    \mentinode{55}{570}{560}{8}{13}{Al terminar, el equipo siguiente le hace una pregunta.}
+    \imagen{equipo-proyecto.png}{650}{200}{690}{431}
+  \end{tikzpicture}
+\end{frame}
+
+% Cómo estudias.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{¿Cómo estudias para una prueba?}
+    \mentinode{55}{290}{1280}{9}{14}{Levanta la mano en cada una que uses.}
+    \panel{54}{360}{296}{500}
+    \centernode{175}{430}{202}{10}{14}{Releo el cuaderno}
+    \panel{316}{360}{558}{500}
+    \centernode{437}{430}{202}{10}{14}{Hago resúmenes}
+    \panel{578}{360}{820}{500}
+    \centernode{699}{430}{202}{10}{14}{Alguien me toma preguntas}
+    \panel{840}{360}{1082}{500}
+    \centernode{961}{430}{202}{10}{14}{Veo videos}
+    \panel{1102}{360}{1344}{500}
+    \centernode{1223}{430}{202}{10}{14}{Estudio la noche anterior}
+    \mentinode{55}{590}{1280}{9}{14}{Hoy vamos a hacer todo eso con tu propio material y con ayuda de la IA.}
+  \end{tikzpicture}
+\end{frame}
+
+% Chatbot y NotebookLM.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{¿Chatbot o NotebookLM?}
+    \panel{54}{290}{661}{520}
+    \centernode{358}{345}{567}{13}{17}{Chatbot}
+    \centernode{358}{440}{567}{9}{13}{ChatGPT o Gemini responden con lo que aprendieron de internet. Pueden inventar datos.}
+    \panel{737}{290}{1344}{520}
+    \centernode{1041}{345}{567}{13}{17}{NotebookLM}
+    \centernode{1041}{440}{567}{9}{13}{Responde solo con las fuentes que tú subes. Cada respuesta trae citas que llevan al texto original.}
+    \mentinode{55}{590}{1280}{9}{14}{Aun así, revisa: puede leer mal una foto borrosa o entender mal una página.}
+  \end{tikzpicture}
+\end{frame}
+
+% Fuentes.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Paso 1: sube tus fuentes}
+    \panel{54}{290}{354}{520}
+    \centernode{204}{340}{260}{11}{15}{Fotos}
+    \centernode{204}{435}{260}{8}{12}{Páginas del cuaderno o del libro, tomadas con el celular.}
+    \panel{384}{290}{684}{520}
+    \centernode{534}{340}{260}{11}{15}{Documentos}
+    \centernode{534}{435}{260}{8}{12}{PDF o documentos de Google Drive.}
+    \panel{714}{290}{1014}{520}
+    \centernode{864}{340}{260}{11}{15}{Web y YouTube}
+    \centernode{864}{435}{260}{8}{12}{El enlace de una página o de un video.}
+    \panel{1044}{290}{1344}{520}
+    \centernode{1194}{340}{260}{11}{15}{Texto}
+    \centernode{1194}{435}{260}{8}{12}{Lo que copies y pegues.}
+    \mentinode{55}{590}{1280}{9}{14}{Un cuaderno por materia. Las fotos, de frente y con buena luz.}
+  \end{tikzpicture}
+\end{frame}
+
+% Demostración.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Estudiemos un tema entre todos}
+    \panel{54}{330}{354}{520}
+    \centernode{204}{380}{260}{12}{16}{1. Subir}
+    \centernode{204}{455}{260}{9}{13}{Fotos de un tema.}
+    \panel{384}{330}{684}{520}
+    \centernode{534}{380}{260}{12}{16}{2. Preguntar}
+    \centernode{534}{455}{260}{9}{13}{¿Qué quieren saber?}
+    \panel{714}{330}{1014}{520}
+    \centernode{864}{380}{260}{12}{16}{3. Comprobar}
+    \centernode{864}{455}{260}{9}{13}{Clic en la cita.}
+    \panel{1044}{330}{1344}{520}
+    \centernode{1194}{380}{260}{12}{16}{4. Repasar}
+    \centernode{1194}{455}{260}{9}{13}{Tarjetas de estudio.}
+    \mentinode{55}{600}{1280}{9}{14}{notebooklm.google.com}
+  \end{tikzpicture}
+\end{frame}
+
+% Mi cuaderno.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{180}{1280}{19.5}{24}{Mi cuaderno de estudio}
+    \panel{54}{280}{1344}{504}
+    \foreach \y in {336,392,448}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{293}{230}{9}{13}{\textbf{1. Elige}}
+    \mentinode{330}{293}{980}{9}{13}{La materia de tu próxima prueba.}
+    \mentinode{80}{349}{230}{9}{13}{\textbf{2. Fotografía}}
+    \mentinode{330}{349}{980}{9}{13}{De tres a seis páginas de tu material.}
+    \mentinode{80}{405}{230}{9}{13}{\textbf{3. Crea}}
+    \mentinode{330}{405}{980}{9}{13}{Un cuaderno nuevo en NotebookLM y sube las fotos.}
+    \mentinode{80}{461}{230}{9}{13}{\textbf{4. Pregunta}}
+    \mentinode{330}{461}{980}{9}{13}{Usa las preguntas de la siguiente diapositiva.}
+    \mentinode{55}{560}{1280}{9}{14}{Puedes tomar las fotos en el celular y seguir en el computador con la misma cuenta.}
+  \end{tikzpicture}
+\end{frame}
+
+% Preguntas para estudiar.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{120}{1280}{19.5}{24}{Preguntas para estudiar}
+    \panel{54}{220}{1344}{500}
+    \foreach \y in {276,332,388,444}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{233}{230}{9}{13}{\textbf{Resumen}}
+    \mentinode{330}{233}{980}{9}{13}{«Resume este tema en cinco ideas clave.»}
+    \mentinode{80}{289}{230}{9}{13}{\textbf{Explicar}}
+    \mentinode{330}{289}{980}{9}{13}{«Explícame [concepto] con un ejemplo de la Amazonía.»}
+    \mentinode{80}{345}{230}{9}{13}{\textbf{Comparar}}
+    \mentinode{330}{345}{980}{9}{13}{«¿En qué se diferencian [A] y [B]? Hazlo en una tabla.»}
+    \mentinode{80}{401}{230}{9}{13}{\textbf{Prueba}}
+    \mentinode{330}{401}{980}{9}{13}{«¿Qué preguntas podrían salir en la prueba?»}
+    \mentinode{80}{457}{230}{9}{13}{\textbf{Comprobar}}
+    \mentinode{330}{457}{980}{9}{13}{Haz clic en el número de la cita. ¿Dice lo mismo tu material?}
+    \mentinode{55}{540}{1280}{9}{14}{Usa la fórmula de la sesión 2: rol, tarea, contexto, formato, tono y límite.}
+  \end{tikzpicture}
+\end{frame}
+
+% Tarjetas y cuestionario.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Prepárate para la prueba}
+    \panel{54}{290}{661}{520}
+    \centernode{358}{345}{567}{13}{17}{Tarjetas}
+    \centernode{358}{440}{567}{9}{13}{Una pregunta de un lado y la respuesta del otro. Separa las que sabes de las que no.}
+    \panel{737}{290}{1344}{520}
+    \centernode{1041}{345}{567}{13}{17}{Cuestionario}
+    \centernode{1041}{440}{567}{9}{13}{Preguntas de opción múltiple sobre tus fuentes. Anota en cuáles fallas.}
+    \mentinode{55}{590}{1280}{8}{13}{Están en el panel Studio. Si no aparecen, pídelo en el chat: «Hazme 5 preguntas sin darme las respuestas».}
+  \end{tikzpicture}
+\end{frame}
+
+% Explícaselo a la IA.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Explícaselo a la IA}
+    \panel{54}{320}{453}{560}
+    \centernode{254}{375}{359}{12}{16}{1. Elige}
+    \centernode{254}{470}{359}{9}{13}{Dos preguntas del cuestionario que fallaste o te costaron.}
+    \panel{499}{320}{899}{560}
+    \centernode{699}{375}{360}{12}{16}{2. Explica}
+    \centernode{699}{470}{360}{9}{13}{Sin mirar tus apuntes, escribe en el chat cómo las explicarías.}
+    \panel{945}{320}{1344}{560}
+    \centernode{1145}{375}{359}{12}{16}{3. Corrige}
+    \centernode{1145}{470}{359}{9}{13}{Pide: «Según mis fuentes, ¿qué está bien, qué está mal y qué me falta?».}
+    \mentinode{55}{610}{1280}{9}{14}{Si puedes explicarlo con tus palabras, lo aprendiste.}
+  \end{tikzpicture}
+\end{frame}
+
+% Aprende de otra forma.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Aprende de otra forma}
+    \mentinode{55}{250}{1280}{9}{14}{En tu equipo, cada uno genera con su material un formato distinto del panel Studio.}
+    \panel{54}{310}{296}{500}
+    \centernode{175}{355}{202}{10}{14}{Audio}
+    \centernode{175}{435}{202}{8}{12}{Un podcast sobre tu tema.}
+    \panel{316}{310}{558}{500}
+    \centernode{437}{355}{202}{10}{14}{Mapa}
+    \centernode{437}{435}{202}{8}{12}{Las ideas y cómo se conectan.}
+    \panel{578}{310}{820}{500}
+    \centernode{699}{355}{202}{10}{14}{Presentación}
+    \centernode{699}{435}{202}{8}{12}{Diapositivas con tus apuntes.}
+    \panel{840}{310}{1082}{500}
+    \centernode{961}{355}{202}{10}{14}{Infografía}
+    \centernode{961}{435}{202}{8}{12}{Una imagen con lo principal.}
+    \panel{1102}{310}{1344}{500}
+    \centernode{1223}{355}{202}{10}{14}{Video}
+    \centernode{1223}{435}{202}{8}{12}{Un resumen narrado.}
+    \mentinode{55}{590}{1280}{9}{14}{Al final, algunos lo muestran al grupo: ¿lo usarías para estudiar?}
+  \end{tikzpicture}
+\end{frame}
+
+% Presentaciones.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{De tus apuntes a una presentación}
+    \panel{54}{270}{1344}{494}
+    \foreach \y in {326,382,438}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{283}{230}{9}{13}{\textbf{1. Genera}}
+    \mentinode{330}{283}{980}{9}{13}{Pide la presentación en Studio sobre un tema de tu material.}
+    \mentinode{80}{339}{230}{9}{13}{\textbf{2. Revisa}}
+    \mentinode{330}{339}{980}{9}{13}{¿Cada diapositiva dice lo que está en tus fuentes?}
+    \mentinode{80}{395}{230}{9}{13}{\textbf{3. Ajusta}}
+    \mentinode{330}{395}{980}{9}{13}{Descárgala y cambia lo necesario en Google Slides.}
+    \mentinode{80}{451}{230}{9}{13}{\textbf{4. Practica}}
+    \mentinode{330}{451}{980}{9}{13}{Pide al chat las preguntas que podría hacerte el profesor.}
+    \mentinode{55}{560}{1280}{9}{14}{La presentación es un borrador: quien la explica eres tú.}
+  \end{tikzpicture}
+\end{frame}
+
+% Ayuda o reemplaza.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{180}{1280}{19.5}{24}{¿Te ayuda o te reemplaza?}
+    \mentinode{55}{270}{1280}{9}{14}{Para cada situación, levanta la mano: ¿la IA te ayuda a aprender o hace el trabajo por ti?}
+    \panel{54}{330}{1344}{580}
+    \foreach \y in {380,430,480,530}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{343}{60}{9}{13}{\textbf{1}}
+    \mentinode{160}{343}{1150}{9}{13}{Le pides que te explique lo que no entendiste.}
+    \mentinode{80}{393}{60}{9}{13}{\textbf{2}}
+    \mentinode{160}{393}{1150}{9}{13}{Entregas el resumen sin haberlo leído.}
+    \mentinode{80}{443}{60}{9}{13}{\textbf{3}}
+    \mentinode{160}{443}{1150}{9}{13}{Te pones a prueba antes del examen.}
+    \mentinode{80}{493}{60}{9}{13}{\textbf{4}}
+    \mentinode{160}{493}{1150}{9}{13}{Presentas las diapositivas tal como salieron.}
+    \mentinode{80}{543}{60}{9}{13}{\textbf{5}}
+    \mentinode{160}{543}{1150}{9}{13}{Crees una respuesta sin revisar la cita.}
+  \end{tikzpicture}
+\end{frame}
+
+% Cuaderno del proyecto.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{140}{1280}{19.5}{24}{El cuaderno del proyecto}
+    \mentinode{55}{225}{1280}{9}{14}{En equipo, creen un cuaderno con la información de su proyecto.}
+    \panel{54}{275}{1344}{499}
+    \foreach \y in {331,387,443}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{288}{230}{9}{13}{\textbf{Fuentes}}
+    \mentinode{330}{288}{980}{9}{13}{Su ficha de Moodle, sus fuentes y notas sin nombres.}
+    \mentinode{80}{344}{230}{9}{13}{\textbf{Pregunten}}
+    \mentinode{330}{344}{980}{9}{13}{«¿Qué datos de nuestro proyecto no tienen fuente?»}
+    \mentinode{80}{400}{230}{9}{13}{\textbf{Pregunten}}
+    \mentinode{330}{400}{980}{9}{13}{«¿Qué preguntas nos haría el público en la Feria?»}
+    \mentinode{80}{456}{230}{9}{13}{\textbf{Generen}}
+    \mentinode{330}{456}{980}{9}{13}{Una infografía o un resumen en audio del proyecto.}
+    \mentinode{55}{560}{1280}{9}{14}{Revisen con las citas lo que responda: el proyecto es suyo.}
+  \end{tikzpicture}
+\end{frame}
+
+% Avance 5.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{160}{1280}{19.5}{24}{Avance 5 en Moodle}
+    \mentinode{55}{240}{1280}{9}{14}{En la sección Proyecto final. Uno del equipo lo sube.}
+    \panel{54}{300}{1344}{468}
+    \foreach \y in {356,412}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{313}{350}{9}{13}{\textbf{3. Lo que averiguamos}}
+    \mentinode{450}{313}{860}{9}{13}{Revisado: cada dato con su fuente.}
+    \mentinode{80}{369}{350}{9}{13}{\textbf{4. Nuestra solución}}
+    \mentinode{450}{369}{860}{9}{13}{Tres preguntas del público en la Feria, con respuesta.}
+    \mentinode{80}{425}{350}{9}{13}{\textbf{6. Imagen y video}}
+    \mentinode{450}{425}{860}{9}{13}{La infografía o el resumen en audio del proyecto.}
+    \mentinode{55}{520}{1280}{9}{14}{Si les falta algún bloque de avances anteriores, complétenlo también.}
+  \end{tikzpicture}
+\end{frame}
+
+% Cierre.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Antes de salir}
+    \mentinode{55}{270}{1280}{9}{14}{Ronda final: ¿qué función usarías para tu próxima prueba?}
+    \mentinode{54}{360}{1280}{14}{18}{Para la próxima semana}
+    \panel{54}{430}{661}{600}
+    \centernode{358}{470}{567}{11}{15}{Estudia con tu cuaderno}
+    \centernode{358}{545}{567}{9}{13}{Úsalo para una prueba real y cuéntanos si te sirvió.}
+    \panel{737}{430}{1344}{600}
+    \centernode{1041}{470}{567}{11}{15}{Avance 5}
+    \centernode{1041}{545}{567}{9}{13}{Terminen en Moodle lo que quedó pendiente.}
+  \end{tikzpicture}
+\end{frame}
+
+% Opcional.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Si hay tiempo}}
+    \mentinode{54}{200}{1280}{19.5}{24}{Busca más fuentes}
+    \mentinode{55}{295}{1280}{9}{14}{En el cuaderno del proyecto, usa la búsqueda de fuentes de NotebookLM.}
+    \panel{54}{370}{453}{580}
+    \centernode{254}{420}{359}{11}{15}{1. Busca}
+    \centernode{254}{505}{359}{8}{12}{Describe tu problema en una frase.}
+    \panel{499}{370}{899}{580}
+    \centernode{699}{420}{360}{11}{15}{2. Revisa}
+    \centernode{699}{505}{360}{8}{12}{¿Quién publicó cada página? ¿Es confiable?}
+    \panel{945}{370}{1344}{580}
+    \centernode{1145}{420}{359}{11}{15}{3. Agrega}
+    \centernode{1145}{505}{359}{8}{12}{Solo las fuentes que pasen la revisión.}
+    \mentinode{55}{640}{1280}{8}{11}{Anoten en la ficha de dónde salió cada dato nuevo.}
+  \end{tikzpicture}
+\end{frame}
+
+\end{document}

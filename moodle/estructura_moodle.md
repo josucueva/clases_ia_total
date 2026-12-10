@@ -10,6 +10,7 @@ Cada sesión es una sección de Moodle cuyo nombre es el tema de la sesión, esc
 | Sesión 2 | ¿Cómo pedirle ayuda a la IA? |
 | Sesión 3 | ¿Cómo crea imágenes, audio y video la IA? |
 | Sesión 4 | ¿Qué herramientas hay para crear video con IA? |
+| Sesión 5 | ¿Cómo puede ayudarme la IA a estudiar? |
 
 Dentro de cada sección van los mismos elementos y en este orden:
 
@@ -38,6 +39,8 @@ Además de las secciones de cada sesión, el curso tiene dos secciones fijas al 
 
 ## Proyecto final
 
+> Los textos listos para copiar en Moodle (descripción de la sección, ficha, foro y tareas de avance) están en `moodle/seccion_proyecto_final.md`.
+
 Esta sección reúne todo lo que los equipos entregan sobre su proyecto. Cada avance llena uno o más **bloques de la ficha del proyecto**. En la última sesión, el equipo docente descarga las entregas («Descargar todas las entregas» en cada tarea) y arma con esos bloques la versión final que se muestra a la comunidad en la Feria.
 
 Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un grupo por equipo y un agrupamiento **«Equipos del proyecto»** que los incluya a todos.
@@ -63,7 +66,7 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 > | 3. Lo que averiguamos | Datos, entrevistas y observaciones, con su fuente. |
 > | 4. Nuestra solución | Cómo ayuda la IA a resolver el problema. |
 > | 5. Prototipo | Lo que construimos: modelo, chatbot o automatización, con capturas o enlace. |
-> | 6. Imagen y video | Portada y reel del proyecto. |
+> | 6. Imagen y video | Portada, reel y clips de video del proyecto. |
 > | 7. Qué aprendimos | Qué funcionó, qué falta y cuál es el siguiente paso. |
 >
 > En cada avance, escriban el número del bloque antes de cada respuesta. Así todo queda ordenado.
@@ -76,12 +79,12 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 | 2 | 2 | 3 | Respuestas a las preguntas pendientes, con fuente. Opcional: podcast de NotebookLM en .mp3. |
 | 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
 | 4 | 4 | 1 a 4 y 6 | Ficha actualizada en clase y el mejor clip de video del proyecto, con su herramienta y prompt. |
-| 5 | 5 | 4 y 5 | Idea de automatización o chatbot para el proyecto. |
+| 5 | 5 | 3, 4 y 6 | Datos revisados con NotebookLM, preguntas de la Feria con respuesta e infografía o resumen en audio. |
 | 6 | 6 | 2 y 4 | Problema en una oración y solución elegida (ficha de diseño). |
 | 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
 | 8 | 8 | 7 | Qué aprendimos y siguiente paso; textos finales revisados. |
 
-Los avances 5 a 8 se detallan al planificar cada sesión.
+Los avances 6 a 8 se detallan al planificar cada sesión.
 
 **Instrucciones de Avance 1:**
 
@@ -119,6 +122,15 @@ Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos
 > **Bloque 6.** El mejor clip de video de la sesión, la herramienta con la que lo hicieron y el prompt que usaron.
 >
 > Indiquen qué partes hicieron con ayuda de la IA y no incluyan datos personales de las personas entrevistadas.
+
+**Instrucciones de Avance 5** (se completa en clase, en la sesión 5):
+
+> Completen estos bloques con ayuda del cuaderno de NotebookLM de su proyecto. Escriban el número del bloque antes de cada respuesta.
+> **Bloque 3.** Lo que averiguaron, revisado: cada dato con su fuente. Corrijan o quiten los datos que no tengan de dónde salieron.
+> **Bloque 4.** Tres preguntas que podría hacerles el público en la Feria, con sus respuestas.
+> **Bloque 6.** La infografía (imagen) o el resumen en audio (.mp3) del proyecto, descargados de NotebookLM.
+>
+> Si les falta algún bloque de avances anteriores, complétenlo también. No suban nombres ni teléfonos de personas entrevistadas.
 
 ---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
@@ -237,6 +249,30 @@ Esta sesión no tiene tarea individual. En clase, cada equipo completa la ficha 
 - En español y de menos de 8 minutos.
 - Explica de forma sencilla cómo la IA genera video a partir de texto o imágenes.
 - Si es posible, muestra cómo reconocer videos falsos.
+
+---
+
+## ¿Cómo puede ayudarme la IA a estudiar? (sesión 5)
+
+| Orden | Elemento | Tipo | Configuración |
+|---|---|---|---|
+| 1 | Introducción | Área de texto y medios | Texto abajo. |
+| 2 | Video: ¿cómo estudiar con NotebookLM? | URL | Ver criterios abajo. |
+| 3 | Presentación de la sesión 5 | Archivo | `sesion5/presentation/presentation_5.pdf` |
+| 4 | Plan de la sesión 5 | Archivo, **oculto** | `sesion5/plan/plan_sesion_5.pdf` (incluye la lista de cotejo). |
+
+Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 5 en la sección Proyecto final. Conviene publicar la introducción unos días antes, para que recuerden traer su material.
+
+**Introducción:**
+
+> En esta sesión aprendemos a usar la IA para estudiar. Con NotebookLM vamos a convertir sus apuntes en preguntas, tarjetas, cuestionarios y presentaciones, y a comprobar cada respuesta con su fuente. Al final, cada equipo usará la misma herramienta con la información de su proyecto.
+>
+> **Para traer:** el cuaderno, libro o guía de una materia en la que tengan una prueba próxima.
+
+**Criterios para elegir el video:**
+- En español y de menos de 8 minutos.
+- Muestra cómo subir fuentes a NotebookLM y hacerle preguntas.
+- Si es posible, muestra las tarjetas, el cuestionario o el resumen en audio.
 
 ---
 
