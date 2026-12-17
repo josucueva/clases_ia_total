@@ -101,12 +101,16 @@ Textos listos para copiar. Cada bloque indica qué crear, el **nombre** que va e
 >
 > Si les falta algún bloque de avances anteriores, complétenlo también. No suban nombres ni teléfonos de personas entrevistadas.
 
-### Avance 6 · El problema, la solución y el primer prototipo
+### Sesión 6 · Problema, Solución y Prototipo
 
-> Escriban el número del bloque antes de cada respuesta.
-> **Bloque 2.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
-> **Bloque 4.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
-> **Bloque 5.** La primera versión del prototipo: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+*Configuración:* crear la tarea **Prototipo** (texto en línea y archivos) junto a las demás tareas del proyecto. Comprobar que Problema, Solución y las otras tareas sigan abiertas y permitan cambiar lo entregado.
+
+> Suban cada parte en la tarea que tiene ese nombre.
+> **Problema.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
+> **Solución.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
+> **Prototipo.** La primera versión: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+>
+> Revisen también qué otras partes le faltan a su grupo (Resumen, Imagen, Nombre, Portada, Demostración en video o Investigación) y complétenlas antes de la próxima sesión.
 >
 > Indiquen qué partes hicieron con ayuda de la IA. La entrevista que ensayaron con la IA no es un dato real: no la incluyan como fuente.
 
@@ -135,7 +139,7 @@ Una fila por equipo y una columna por sesión, con «idea clara», «en definici
 1. Descripción de la sección (resumen)
 2. Así será la ficha de su proyecto (página)
 3. Foro de mi equipo (foro)
-4. Avance 1 … Avance 8 (tareas, en orden)
+4. Tareas del proyecto, en orden; desde la sesión 6, también Prototipo
 5. Estado de los proyectos (oculto)
 
 **Al final del programa:** en cada tarea de avance, «Ver todas las entregas» → «Descargar todas las entregas» descarga un archivo por equipo. Con esos bloques se arma la ficha final que se muestra en la Feria.

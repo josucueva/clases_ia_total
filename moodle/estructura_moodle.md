@@ -81,7 +81,7 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 | 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
 | 4 | 4 | 1 a 4 y 6 | Ficha actualizada en clase y el mejor clip de video del proyecto, con su herramienta y prompt. |
 | 5 | 5 | 3, 4 y 6 | Datos revisados con NotebookLM, preguntas de la Feria con respuesta e infografía o resumen en audio. |
-| 6 | 6 | 2, 4 y 5 | Problema en una oración, solución elegida y primera versión del prototipo. |
+| 6 | 6 | 2, 4 y 5 | En las tareas Problema, Solución y Prototipo: problema en una oración, solución elegida y primera versión. Además, las partes que le falten a cada grupo. |
 | 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
 | 8 | 8 | 7 | Qué aprendimos y siguiente paso; textos finales revisados. |
 
@@ -133,12 +133,16 @@ Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos
 >
 > Si les falta algún bloque de avances anteriores, complétenlo también. No suban nombres ni teléfonos de personas entrevistadas.
 
-**Instrucciones de Avance 6** (se completa en clase, en la sesión 6):
+**Entregas de la sesión 6: Problema, Solución y Prototipo** (se comienzan en clase):
 
-> Escriban el número del bloque antes de cada respuesta.
-> **Bloque 2.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
-> **Bloque 4.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
-> **Bloque 5.** La primera versión del prototipo: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+*Configuración:* crear la tarea **Prototipo** (texto en línea y archivos) junto a las demás tareas del proyecto. Comprobar que Problema, Solución y las otras tareas sigan abiertas y permitan cambiar lo entregado.
+
+> Suban cada parte en la tarea que tiene ese nombre.
+> **Problema.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
+> **Solución.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
+> **Prototipo.** La primera versión: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+>
+> Revisen también qué otras partes le faltan a su grupo (Resumen, Imagen, Nombre, Portada, Demostración en video o Investigación) y complétenlas antes de la próxima sesión.
 >
 > Indiquen qué partes hicieron con ayuda de la IA. La entrevista que ensayaron con la IA no es un dato real: no la incluyan como fuente.
 
@@ -295,7 +299,7 @@ Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 5 e
 | 3 | Presentación de la sesión 6 | Archivo | `sesion6/presentation/presentation_6.pdf` |
 | 4 | Plan de la sesión 6 | Archivo, **oculto** | `sesion6/plan/plan_sesion_6.pdf` (incluye la lista de cotejo). |
 
-Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 6 en la sección Proyecto final.
+Esta sesión no tiene tarea individual. En clase, cada equipo actualiza Problema y Solución, sube su Prototipo y empieza a completar las partes que le faltan.
 
 **Introducción:**
 
