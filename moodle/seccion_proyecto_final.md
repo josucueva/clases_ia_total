@@ -101,13 +101,21 @@ Textos listos para copiar. Cada bloque indica qué crear, el **nombre** que va e
 >
 > Si les falta algún bloque de avances anteriores, complétenlo también. No suban nombres ni teléfonos de personas entrevistadas.
 
-### Avances 6 a 8
+### Avance 6 · El problema, la solución y el primer prototipo
+
+> Escriban el número del bloque antes de cada respuesta.
+> **Bloque 2.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
+> **Bloque 4.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
+> **Bloque 5.** La primera versión del prototipo: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+>
+> Indiquen qué partes hicieron con ayuda de la IA. La entrevista que ensayaron con la IA no es un dato real: no la incluyan como fuente.
+
+### Avances 7 y 8
 
 Se crean igual cuando se planifique cada sesión:
 
 | Avance | Sesión | Bloques |
 |---|---|---|
-| 6 | 6 | 2 y 4: problema en una oración y solución elegida |
 | 7 | 7 | 5: prototipo funcionando, con enlace, capturas o video corto |
 | 8 | 8 | 7: qué aprendimos y siguiente paso; textos finales revisados |
 

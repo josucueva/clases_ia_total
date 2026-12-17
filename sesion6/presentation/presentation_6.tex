@@ -1,0 +1,438 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setsansfont{Inter 18pt}[BoldFont={Inter 18pt SemiBold}]
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{graphicx}
+\usepackage{tikz}
+\graphicspath{{sesion6/presentation/images/}{images/}}
+
+\definecolor{tinta}{HTML}{191A20}
+\definecolor{azul}{HTML}{224765}
+\definecolor{tarjeta}{HTML}{F5F5F5}
+\definecolor{imagenA}{HTML}{D9E1F2}
+\definecolor{imagenB}{HTML}{DDEBE3}
+
+\setbeamercolor{normal text}{fg=tinta,bg=white}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{footline}{}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Coordinates follow the 1398x786 canvas used in session 1.
+\newcommand{\px}[1]{\dimexpr\paperwidth*#1/1398\relax}
+\newcommand{\py}[1]{\dimexpr\paperheight*#1/786\relax}
+\newcommand{\mentinode}[6]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=left]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\centernode}[6]{%
+  \node[anchor=center,inner sep=0pt,outer sep=0pt,text width=\px{#3},align=center]
+    at ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    {{\color{tinta}\fontsize{#4}{#5}\selectfont #6}};%
+}
+\newcommand{\panel}[4]{%
+  \fill[tarjeta,rounded corners=5pt]
+    ([xshift=\px{#1},yshift=-\py{#2}]current page.north west)
+    rectangle
+    ([xshift=\px{#3},yshift=-\py{#4}]current page.north west);%
+}
+\newcommand{\flecha}[3]{%
+  \draw[->,line width=1pt] ([xshift=\px{#1},yshift=-\py{#3}]current page.north west) -- ([xshift=\px{#2},yshift=-\py{#3}]current page.north west);%
+}
+% Imagen 8:5 (o la proporción indicada): si el archivo existe se incluye; si no, queda un recuadro de reserva.
+% #1 archivo, #2 x, #3 y, #4 ancho, #5 alto de la reserva (lienzo 1398x786).
+\newcommand{\imagen}[5]{%
+  \IfFileExists{images/#1}{\def\hayimagen{1}}{\IfFileExists{sesion6/presentation/images/#1}{\def\hayimagen{1}}{\def\hayimagen{0}}}%
+  \if\hayimagen1
+    \node[anchor=north west,inner sep=0] at ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      {\includegraphics[width=\px{#4}]{#1}};%
+  \else
+    \fill[imagenB,rounded corners=5pt] ([xshift=\px{#2},yshift=-\py{#3}]current page.north west)
+      rectangle ++(\px{#4},-\py{#5});%
+    \node[anchor=center,text=tinta] at ([xshift=\px{#2}+\px{#4}/2,yshift=-\py{#3}-\py{#5}/2]current page.north west)
+      {\fontsize{8}{10}\selectfont #1};%
+  \fi
+}
+
+\definecolor{revisar}{HTML}{F6DCCB}
+\newcommand{\pt}[2]{([xshift=\px{#1},yshift=-\py{#2}]current page.north west)}
+\newcommand{\caja}[5]{\fill[#5,rounded corners=5pt] \pt{#1}{#2} rectangle \pt{#3}{#4};}
+
+\begin{document}
+
+% Portada.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{640}{28}{42}{Diseñemos una solución con IA}
+    \mentinode{55}{470}{600}{11}{16}{Design Thinking para resolver un problema de nuestra comunidad.}
+    \imagen{portada-diseno.png}{700}{300}{640}{400}
+  \end{tikzpicture}
+\end{frame}
+
+% Agenda.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{200}{1280}{19.5}{24}{Hoy}
+    \panel{54}{320}{296}{500}
+    \centernode{175}{360}{210}{14}{18}{1}
+    \centernode{175}{440}{205}{10}{14}{Avance del proyecto}
+    \panel{316}{320}{558}{500}
+    \centernode{437}{360}{210}{14}{18}{2}
+    \centernode{437}{440}{205}{10}{14}{Empatizar y definir}
+    \panel{578}{320}{820}{500}
+    \centernode{699}{360}{210}{14}{18}{3}
+    \centernode{699}{440}{205}{10}{14}{Idear y elegir}
+    \panel{840}{320}{1082}{500}
+    \centernode{961}{360}{210}{14}{18}{4}
+    \centernode{961}{440}{205}{10}{14}{Prototipar y evaluar}
+    \panel{1102}{320}{1344}{500}
+    \centernode{1223}{360}{210}{14}{18}{5}
+    \centernode{1223}{440}{205}{10}{14}{Muestra y Avance 6}
+    \mentinode{55}{590}{1280}{9}{14}{Pausa a la mitad de la clase.}
+  \end{tikzpicture}
+\end{frame}
+
+% Avance.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{150}{560}{19.5}{24}{Avance del proyecto final}
+    \mentinode{55}{330}{560}{10}{15}{En 90 segundos, cada equipo cuenta:}
+    \mentinode{55}{410}{560}{9}{14}{1. Qué problema quieren resolver}
+    \mentinode{55}{470}{560}{9}{14}{2. Qué es lo que menos claro tienen}
+    \mentinode{55}{570}{560}{8}{13}{Hoy trabajamos justo en esa parte.}
+    \imagen{equipo-proyecto.png}{650}{200}{690}{431}
+  \end{tikzpicture}
+\end{frame}
+
+% Design Thinking.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{150}{1280}{19.5}{24}{¿Qué es Design Thinking?}
+    \mentinode{55}{240}{1280}{9}{14}{Una forma de resolver problemas que empieza por las personas, no por la tecnología.}
+    \panel{54}{310}{296}{530}
+    \centernode{175}{350}{202}{10}{14}{1. Empatizar}
+    \centernode{175}{450}{202}{8}{12}{¿Quién tiene el problema y cómo lo vive?}
+    \panel{316}{310}{558}{530}
+    \centernode{437}{350}{202}{10}{14}{2. Definir}
+    \centernode{437}{450}{202}{8}{12}{¿Cuál es exactamente el problema?}
+    \panel{578}{310}{820}{530}
+    \centernode{699}{350}{202}{10}{14}{3. Idear}
+    \centernode{699}{450}{202}{8}{12}{¿De cuántas formas se puede resolver?}
+    \panel{840}{310}{1082}{530}
+    \centernode{961}{350}{202}{10}{14}{4. Prototipar}
+    \centernode{961}{450}{202}{8}{12}{¿Cuál es la versión más simple?}
+    \panel{1102}{310}{1344}{530}
+    \centernode{1223}{350}{202}{10}{14}{5. Evaluar}
+    \centernode{1223}{450}{202}{8}{12}{¿Funciona? ¿Qué hay que cambiar?}
+    \mentinode{55}{590}{1280}{9}{14}{No es una línea recta: si algo falla, se vuelve a una fase anterior.}
+  \end{tikzpicture}
+\end{frame}
+
+% La IA en cada fase.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{130}{1280}{19.5}{24}{¿Qué hace la IA y qué hacen ustedes?}
+    \panel{54}{230}{1344}{554}
+    \foreach \y in {284,338,392,446,500}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{243}{210}{9}{12}{\textbf{Fase}}
+    \mentinode{310}{243}{430}{9}{12}{\textbf{La IA ayuda a}}
+    \mentinode{760}{243}{560}{9}{12}{\textbf{Ustedes}}
+    \mentinode{80}{297}{210}{9}{12}{Empatizar}
+    \mentinode{310}{297}{430}{9}{12}{Ensayar una entrevista}
+    \mentinode{760}{297}{560}{9}{12}{Comparan con lo que averiguaron}
+    \mentinode{80}{351}{210}{9}{12}{Definir}
+    \mentinode{310}{351}{430}{9}{12}{Encontrar lo que no está claro}
+    \mentinode{760}{351}{560}{9}{12}{Escriben el problema}
+    \mentinode{80}{405}{210}{9}{12}{Idear}
+    \mentinode{310}{405}{430}{9}{12}{Proponer más ideas}
+    \mentinode{760}{405}{560}{9}{12}{Eligen la mejor}
+    \mentinode{80}{459}{210}{9}{12}{Prototipar}
+    \mentinode{310}{459}{430}{9}{12}{Construir la primera versión}
+    \mentinode{760}{459}{560}{9}{12}{Ponen la información y las reglas}
+    \mentinode{80}{513}{210}{9}{12}{Evaluar}
+    \mentinode{310}{513}{430}{9}{12}{Inventar preguntas difíciles}
+    \mentinode{760}{513}{560}{9}{12}{Prueban y corrigen}
+    \mentinode{55}{610}{1280}{9}{14}{La IA propone. Ustedes conocen a su comunidad y deciden.}
+  \end{tikzpicture}
+\end{frame}
+
+% Empatizar: proceso.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 1: Empatizar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Conozcan a quien tiene el problema}
+    \panel{54}{280}{1344}{504}
+    \foreach \y in {336,392,448}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{293}{230}{9}{13}{\textbf{1. Elige}}
+    \mentinode{330}{293}{980}{9}{13}{Cada uno escoge una persona distinta afectada por el problema.}
+    \mentinode{80}{349}{230}{9}{13}{\textbf{2. Entrevista}}
+    \mentinode{330}{349}{980}{9}{13}{Pide a la IA que actúe como esa persona y hazle cinco preguntas.}
+    \mentinode{80}{405}{230}{9}{13}{\textbf{3. Anota}}
+    \mentinode{330}{405}{980}{9}{13}{Qué le molesta, qué necesita y qué hace hoy para resolverlo.}
+    \mentinode{80}{461}{230}{9}{13}{\textbf{4. Compara}}
+    \mentinode{330}{461}{980}{9}{13}{¿Coincide con lo que averiguaron en su comunidad?}
+    \mentinode{55}{560}{1280}{8}{13}{Ejemplo: si los visitantes no saben qué conocer, afecta al turista, al guía y a quien vende comida.}
+  \end{tikzpicture}
+\end{frame}
+
+% Empatizar: prompt.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 1: Empatizar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Entrevista a la IA}
+    \caja{54}{270}{1344}{400}{imagenB}
+    \centernode{699}{335}{1220}{9}{14}{«Actúa como [persona] de San Juan Bosco que tiene este problema: [problema]. Te haré preguntas, una por una. Responde como esa persona, en dos o tres frases.»}
+    \panel{54}{425}{453}{590}
+    \centernode{254}{462}{359}{10}{14}{Pregunta}
+    \centernode{254}{538}{359}{9}{13}{¿Cuándo fue la última vez que te pasó?}
+    \panel{499}{425}{899}{590}
+    \centernode{699}{462}{360}{10}{14}{Pregunta}
+    \centernode{699}{538}{360}{9}{13}{¿Qué hiciste para resolverlo?}
+    \panel{945}{425}{1344}{590}
+    \centernode{1145}{462}{359}{10}{14}{Pregunta}
+    \centernode{1145}{538}{359}{9}{13}{¿Qué fue lo más difícil?}
+    \mentinode{55}{630}{1280}{8.5}{13}{Es un ensayo: lo que responde la IA no es un dato real. No lo pongan como entrevista en su ficha.}
+  \end{tikzpicture}
+\end{frame}
+
+% Definir: proceso.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 2: Definir}}
+    \mentinode{54}{180}{1280}{19.5}{24}{El problema en una oración}
+    \caja{54}{265}{1344}{345}{imagenB}
+    \centernode{699}{305}{1220}{9}{14}{[Persona] necesita una manera de [qué necesita] porque [por qué le pasa].}
+    \panel{54}{375}{1344}{591}
+    \foreach \y in {429,483,537}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{388}{230}{9}{13}{\textbf{1. Escribe}}
+    \mentinode{330}{388}{980}{9}{13}{Cada uno escribe su versión de la oración.}
+    \mentinode{80}{442}{230}{9}{13}{\textbf{2. Comparen}}
+    \mentinode{330}{442}{980}{9}{13}{El equipo lee todas y arma una sola.}
+    \mentinode{80}{496}{230}{9}{13}{\textbf{3. Consulten}}
+    \mentinode{330}{496}{980}{9}{13}{«¿Qué no queda claro en esta oración? Hazme tres preguntas.»}
+    \mentinode{80}{550}{230}{9}{13}{\textbf{4. Corrijan}}
+    \mentinode{330}{550}{980}{9}{13}{Respondan las preguntas y escriban la versión final.}
+    \mentinode{55}{630}{1280}{8.5}{13}{La oración no menciona la solución: todavía no hablamos de aplicaciones ni de chatbots.}
+  \end{tikzpicture}
+\end{frame}
+
+% Definir: votación.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 2: Definir}}
+    \mentinode{54}{180}{1280}{19.5}{24}{¿Cuál está mejor definido?}
+    \panel{54}{290}{1344}{470}
+    \foreach \y in {350,410}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{303}{60}{9}{13}{\textbf{A}}
+    \mentinode{160}{303}{1150}{9}{13}{Falta turismo en el cantón.}
+    \mentinode{80}{363}{60}{9}{13}{\textbf{B}}
+    \mentinode{160}{363}{1150}{9}{13}{San Juan Bosco necesita una aplicación de turismo con IA.}
+    \mentinode{80}{423}{60}{9}{13}{\textbf{C}}
+    \mentinode{160}{423}{1150}{9}{13}{Los visitantes necesitan saber qué conocer, porque la información está dispersa.}
+    \mentinode{55}{570}{1280}{9}{14}{¿Qué les falta a las otras dos?}
+  \end{tikzpicture}
+\end{frame}
+
+% Idear: proceso.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 3: Idear}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Primero ustedes, después la IA}
+    \panel{54}{270}{1344}{438}
+    \foreach \y in {326,382}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{283}{230}{9}{13}{\textbf{1. Solo}}
+    \mentinode{330}{283}{980}{9}{13}{Cada uno escribe dos ideas, sin usar la IA.}
+    \mentinode{80}{339}{230}{9}{13}{\textbf{2. Con IA}}
+    \mentinode{330}{339}{980}{9}{13}{Pidan cinco ideas más con el prompt de abajo.}
+    \mentinode{80}{395}{230}{9}{13}{\textbf{3. Junten}}
+    \mentinode{330}{395}{980}{9}{13}{Combinen las ideas propias con las de la IA. Todavía no descarten.}
+    \caja{54}{470}{1344}{600}{imagenB}
+    \centernode{699}{535}{1220}{9}{14}{«Este es nuestro problema: [oración]. Nuestras ideas son: [ideas]. Propón cinco ideas distintas que usen IA, que un equipo de colegio pueda hacer gratis y en pocas semanas.»}
+  \end{tikzpicture}
+\end{frame}
+
+% Idear: elegir.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 3: Idear}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Elijan una idea}
+    \mentinode{55}{270}{1280}{9}{14}{Escojan sus tres favoritas y denle a cada una de 1 a 3 puntos por pregunta.}
+    \panel{54}{325}{1344}{549}
+    \foreach \y in {381,437,493}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{338}{230}{9}{13}{\textbf{Ayuda}}
+    \mentinode{330}{338}{980}{9}{13}{¿Resuelve lo que necesita la persona de la oración?}
+    \mentinode{80}{394}{230}{9}{13}{\textbf{Posible}}
+    \mentinode{330}{394}{980}{9}{13}{¿La podemos hacer con herramientas gratuitas antes de la Feria?}
+    \mentinode{80}{450}{230}{9}{13}{\textbf{Información}}
+    \mentinode{330}{450}{980}{9}{13}{¿Tenemos los datos que necesita o los podemos conseguir?}
+    \mentinode{80}{506}{230}{9}{13}{\textbf{Se muestra}}
+    \mentinode{330}{506}{980}{9}{13}{¿La gente la puede probar en la Feria?}
+    \mentinode{55}{600}{1280}{9}{14}{Gana la de más puntos. Si hay empate, la más sencilla de hacer.}
+  \end{tikzpicture}
+\end{frame}
+
+% Prototipar: herramienta.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 4: Prototipar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{La versión más simple que funciona}
+    \panel{54}{275}{1344}{555}
+    \foreach \y in {331,387,443,499}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{288}{360}{9}{12}{\textbf{Si su idea es}}
+    \mentinode{460}{288}{350}{9}{12}{\textbf{Pueden usar}}
+    \mentinode{830}{288}{500}{9}{12}{\textbf{Primera versión}}
+    \mentinode{80}{344}{360}{9}{12}{Responder preguntas}
+    \mentinode{460}{344}{350}{9}{12}{Gemini o ChatGPT}
+    \mentinode{830}{344}{500}{9}{12}{Un asistente con tres respuestas}
+    \mentinode{80}{400}{360}{9}{12}{Explicar documentos}
+    \mentinode{460}{400}{350}{9}{12}{NotebookLM}
+    \mentinode{830}{400}{500}{9}{12}{Un cuaderno con tres fuentes}
+    \mentinode{80}{456}{360}{9}{12}{Informar o enseñar}
+    \mentinode{460}{456}{350}{9}{12}{Canva, Gemini}
+    \mentinode{830}{456}{500}{9}{12}{Un afiche, una guía o un video corto}
+    \mentinode{80}{512}{360}{9}{12}{Recoger datos}
+    \mentinode{460}{512}{350}{9}{12}{Google Forms y Sheets}
+    \mentinode{830}{512}{500}{9}{12}{Una encuesta de cinco preguntas}
+    \mentinode{55}{610}{1280}{9}{14}{No tiene que estar completo ni verse bonito: tiene que poderse probar.}
+  \end{tikzpicture}
+\end{frame}
+
+% Prototipar: demostración.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 4: Prototipar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Creemos un asistente entre todos}
+    \panel{54}{275}{1344}{515}
+    \foreach \y in {335,395,455}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{288}{230}{9}{13}{\textbf{Rol}}
+    \mentinode{330}{288}{980}{9}{13}{«Eres un guía que ayuda a quienes visitan San Juan Bosco.»}
+    \mentinode{80}{348}{230}{9}{13}{\textbf{Información}}
+    \mentinode{330}{348}{980}{9}{13}{«Usa solo estos datos: [datos que averiguamos].»}
+    \mentinode{80}{408}{230}{9}{13}{\textbf{Forma}}
+    \mentinode{330}{408}{980}{9}{13}{«Responde en español sencillo, en menos de cinco líneas.»}
+    \mentinode{80}{468}{230}{9}{13}{\textbf{Límite}}
+    \mentinode{330}{468}{980}{9}{13}{«Si no tienes el dato, dilo y sugiere a quién preguntar.»}
+    \mentinode{55}{565}{1280}{9}{14}{En Gemini se guarda como un Gem. También sirve pegar las instrucciones en un chat nuevo.}
+    \mentinode{55}{620}{1280}{9}{14}{¿Qué pasa si quitamos el límite?}
+  \end{tikzpicture}
+\end{frame}
+
+% Prototipar: manos a la obra.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 4: Prototipar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Hagan su primera versión}
+    \panel{54}{280}{1344}{504}
+    \foreach \y in {336,392,448}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{293}{230}{9}{13}{\textbf{1. Repartan}}
+    \mentinode{330}{293}{980}{9}{13}{Cada integrante prepara una parte: rol, información, forma o límite.}
+    \mentinode{80}{349}{230}{9}{13}{\textbf{2. Junten}}
+    \mentinode{330}{349}{980}{9}{13}{Armen las instrucciones en un documento compartido.}
+    \mentinode{80}{405}{230}{9}{13}{\textbf{3. Creen}}
+    \mentinode{330}{405}{980}{9}{13}{Cada uno las pega en su computador y hace una pregunta.}
+    \mentinode{80}{461}{230}{9}{13}{\textbf{4. Guarden}}
+    \mentinode{330}{461}{980}{9}{13}{Las instrucciones y una captura de una buena respuesta.}
+    \mentinode{55}{560}{1280}{9}{14}{Si no hacen un asistente, repártanse las partes de su afiche, cuaderno o encuesta.}
+  \end{tikzpicture}
+\end{frame}
+
+% Evaluar.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Fase 5: Evaluar}}
+    \mentinode{54}{180}{1280}{19.5}{24}{Intenten que falle}
+    \panel{54}{260}{453}{410}
+    \centernode{254}{296}{359}{11}{15}{Pregunta normal}
+    \centernode{254}{366}{359}{9}{13}{La que haría cualquier persona.}
+    \panel{499}{260}{899}{410}
+    \centernode{699}{296}{360}{11}{15}{Pregunta difícil}
+    \centernode{699}{366}{360}{9}{13}{Con un dato que no le dieron.}
+    \panel{945}{260}{1344}{410}
+    \centernode{1145}{296}{359}{11}{15}{Fuera de tema}
+    \centernode{1145}{366}{359}{9}{13}{Algo que no tiene que ver.}
+    \caja{54}{425}{1344}{505}{imagenB}
+    \centernode{699}{465}{1220}{9}{14}{«Dame cinco preguntas difíciles que [persona] le haría a este proyecto: [descripción].»}
+    \mentinode{55}{550}{1280}{9}{14}{Anoten qué falló, cambien las instrucciones y prueben otra vez.}
+    \mentinode{55}{605}{1280}{9}{14}{Si inventó un dato, revisen la información y el límite.}
+  \end{tikzpicture}
+\end{frame}
+
+% Muestra.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{150}{1280}{19.5}{24}{Muestra}
+    \mentinode{55}{240}{1280}{10}{15}{Cada equipo lee su oración del problema y enseña su prototipo en un minuto.}
+    \panel{54}{310}{354}{510}
+    \centernode{204}{350}{260}{12}{16}{Relevancia}
+    \centernode{204}{440}{260}{9}{13}{¿Es un problema real de la comunidad?}
+    \panel{384}{310}{684}{510}
+    \centernode{534}{350}{260}{12}{16}{Funciona}
+    \centernode{534}{440}{260}{9}{13}{¿Se puede probar?}
+    \panel{714}{310}{1014}{510}
+    \centernode{864}{350}{260}{12}{16}{Presentación}
+    \centernode{864}{440}{260}{9}{13}{¿Se entiende rápido?}
+    \panel{1044}{310}{1344}{510}
+    \centernode{1194}{350}{260}{12}{16}{Impacto}
+    \centernode{1194}{440}{260}{9}{13}{¿A quién ayudaría?}
+    \mentinode{55}{570}{1280}{9}{14}{Esto es lo que se mirará en la Feria. Digan dos aciertos y una mejora.}
+  \end{tikzpicture}
+\end{frame}
+
+% Avance 6.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{160}{1280}{19.5}{24}{Avance 6 en Moodle}
+    \mentinode{55}{240}{1280}{9}{14}{En la sección Proyecto final. Uno del equipo lo sube.}
+    \panel{54}{300}{1344}{468}
+    \foreach \y in {356,412}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{313}{350}{9}{13}{\textbf{2. El problema}}
+    \mentinode{450}{313}{860}{9}{13}{La oración final y a quién afecta.}
+    \mentinode{80}{369}{350}{9}{13}{\textbf{4. Nuestra solución}}
+    \mentinode{450}{369}{860}{9}{13}{La idea elegida, por qué la eligieron y qué hace la IA.}
+    \mentinode{80}{425}{350}{9}{13}{\textbf{5. Prototipo}}
+    \mentinode{450}{425}{860}{9}{13}{Instrucciones, enlace o captura, y una falla que corrigieron.}
+    \mentinode{55}{520}{1280}{9}{14}{Indiquen qué partes hicieron con ayuda de la IA.}
+  \end{tikzpicture}
+\end{frame}
+
+% Cierre.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{170}{1280}{19.5}{24}{Antes de salir}
+    \mentinode{55}{270}{1280}{9}{14}{Ronda final: ¿qué cambió en su proyecto desde que empezó la clase?}
+    \mentinode{54}{360}{1280}{14}{18}{Para la próxima sesión}
+    \panel{54}{430}{661}{600}
+    \centernode{358}{470}{567}{11}{15}{Prueben con alguien real}
+    \centernode{358}{545}{567}{9}{13}{Muestren el prototipo a una persona que tenga el problema y anoten qué dijo.}
+    \panel{737}{430}{1344}{600}
+    \centernode{1041}{470}{567}{11}{15}{Consigan lo que falta}
+    \centernode{1041}{545}{567}{9}{13}{Busquen los datos que el prototipo no supo responder.}
+  \end{tikzpicture}
+\end{frame}
+
+% Opcional.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Si hay tiempo}}
+    \mentinode{54}{200}{1280}{19.5}{24}{La IA como jurado}
+    \caja{54}{310}{1344}{440}{imagenB}
+    \centernode{699}{375}{1220}{9}{14}{«Eres jurado de una feria de proyectos escolares. Este es el nuestro: [problema, solución y prototipo]. Haznos tres preguntas, una por una, y al final dinos qué mejorar.»}
+    \mentinode{55}{510}{1280}{9}{14}{Respondan sin ayuda de la IA. ¿Qué pregunta les costó más?}
+    \mentinode{55}{570}{1280}{9}{14}{Anótenla: es probable que alguien se la haga en la Feria.}
+  \end{tikzpicture}
+\end{frame}
+
+\end{document}

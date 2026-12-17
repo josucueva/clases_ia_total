@@ -1,0 +1,179 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot]{babel}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}\setsansfont{DejaVu Sans}
+\usepackage[margin=1.9cm]{geometry}
+\usepackage{array,tabularx,longtable,booktabs,enumitem,xcolor,hyperref,fancyhdr,lastpage}
+\usepackage[most]{tcolorbox}
+\definecolor{azul}{HTML}{224765}\definecolor{claro}{HTML}{F0F4F7}\definecolor{gris}{HTML}{4F5C68}
+\hypersetup{colorlinks=true,linkcolor=azul,urlcolor=azul}
+\setlist[itemize]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=*,itemsep=2pt,topsep=3pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small IA Total | Sesión 6}\fancyhead[R]{\small Guía de actividades}\fancyfoot[C]{\small \thepage\ de \pageref{LastPage}}\setlength{\headheight}{14pt}
+\newtcolorbox{actividad}[1]{breakable,colback=claro,colframe=azul,title=\textbf{#1},fonttitle=\sffamily,boxrule=.5pt}
+\newcommand{\diapos}[1]{\textcolor{gris}{\small\textsf{Diapositivas: #1}}\par}
+\begin{document}
+\begin{center}
+{\Huge\sffamily\bfseries Plan de actividades: sesión 6}\\[6pt]
+{\Large Diseñemos una solución con IA}\\[5pt]
+{\large Programa IA Total | San Juan Bosco, Morona Santiago}\\[8pt]
+{\small Guía para coordinación entre instructor y asistente técnico | Versión 1.0 | 19 de diciembre de 2026}
+\end{center}
+\begin{actividad}{Alcance del documento}
+Esta guía indica qué actividades realizar, cuándo, con qué materiales y cómo participan los estudiantes. No establece las palabras del instructor ni sustituye sus explicaciones. La sesión es un taller de Design Thinking: cada equipo recorre las cinco fases con el problema de su proyecto final, usa la IA como apoyo en cada una y termina con una primera versión de su prototipo.
+\end{actividad}
+
+\section{Datos y objetivos}
+\noindent\begin{tabularx}{\textwidth}{@{}p{3.3cm}X@{}}\toprule
+\textbf{Grupo} & 40--50 estudiantes de bachillerato, cada uno con computador y celular conectados a internet; equipos de proyecto final de 4--5 integrantes.\\
+\textbf{Duración} & 240 minutos presenciales, con una pausa de 15 minutos.\\
+\textbf{Tema} & Design Thinking con IA: empatizar, definir, idear, prototipar y evaluar; qué hace la IA y qué decide el equipo en cada fase; prototipo mínimo; criterios de la Feria.\\
+\textbf{Materiales} & Presentación PDF (18 diapositivas y 1 opcional); Gemini, ChatGPT, NotebookLM, Canva, Google Docs y Google Forms; Moodle; lista de cotejo (sección 4).\\
+\textbf{Productos} & Por estudiante: notas de la entrevista simulada, su versión del problema y dos ideas propias. Por equipo: problema en una oración, idea elegida, primera versión del prototipo y Avance 6 en Moodle.\\\bottomrule
+\end{tabularx}
+
+\medskip
+Al terminar, los estudiantes podrán explicar las cinco fases de Design Thinking; describir un problema desde la persona que lo vive; usar la IA para ensayar una entrevista, aclarar el problema, ampliar sus ideas y poner a prueba una solución; elegir una idea con criterios; y construir y corregir una primera versión.
+
+\section{Cronograma general}
+\small
+\begin{longtable}{@{}p{2.0cm}p{1.1cm}p{5.2cm}p{5.6cm}@{}}
+\toprule \textbf{Minutos} & \textbf{Dur.} & \textbf{Bloque} & \textbf{Modalidad}\\\midrule\endhead
+00--05 & 5 & Inicio & Diapositivas 1--2. Objetivo y agenda.\\
+05--25 & 20 & Avance del proyecto final & Diapositiva 3. Cada equipo, 90 segundos.\\
+25--35 & 10 & Design Thinking y la IA & Diapositivas 4--5. Explicación.\\
+35--60 & 25 & Fase 1: Empatizar & Diapositivas 6--7. Individual y en equipo.\\
+60--80 & 20 & Fase 2: Definir & Diapositivas 8--9. Votación, individual y en equipo.\\
+80--105 & 25 & Fase 3: Idear & Diapositivas 10--11. Individual y en equipo.\\
+105--120 & 15 & Pausa & ---\\
+120--135 & 15 & Fase 4: Prototipar, demostración & Diapositivas 12--13. Todo el grupo.\\
+135--175 & 40 & Fase 4: primera versión & Diapositiva 14. En equipos.\\
+175--190 & 15 & Fase 5: Evaluar & Diapositiva 15. Individual y en equipo.\\
+190--212 & 22 & Muestra & Diapositiva 16. Cada equipo, 2 minutos.\\
+212--230 & 18 & Avance 6 en Moodle & Diapositiva 17. En equipos.\\
+230--240 & 10 & Cierre y tarea & Diapositiva 18.\\
+--- & --- & Si hay tiempo & Diapositiva 19. La IA como jurado.\\\bottomrule
+\end{longtable}
+\normalsize
+
+\section{Desarrollo de la sesión}
+\subsection{00--05 | Inicio}
+\diapos{1--2.}
+Presentar el objetivo y la agenda. Los equipos se sientan juntos y abren lo que han subido a Moodle.
+
+\subsection{05--25 | Avance del proyecto final}
+\diapos{3.}
+Cada equipo cuenta en 90 segundos qué problema quiere resolver y qué es lo que menos claro tiene. El asistente controla el tiempo; el instructor anota qué equipos necesitan más ayuda en el taller.
+
+\subsection{25--35 | Design Thinking y la IA}
+\diapos{4--5.}
+Explicar las cinco fases y la pregunta que responde cada una. Aclarar que se puede volver a una fase anterior. Mostrar en la tabla qué hace la IA y qué le toca al equipo: la IA propone, el equipo conoce a su comunidad y decide. El ejemplo de las diapositivas es el de los visitantes que no saben qué conocer en el cantón.
+
+\subsection{35--60 | Fase 1: Empatizar}
+\diapos{6--7.}
+\begin{enumerate}
+\item 35--40: cada integrante escoge una persona distinta afectada por el problema de su equipo. El instructor muestra un turno de la entrevista con el prompt de la diapositiva 7.
+\item 40--52: cada estudiante entrevista a la IA, que actúa como esa persona, con al menos cinco preguntas, y anota qué le molesta, qué necesita y qué hace hoy para resolverlo.
+\item 52--60: el equipo compara las notas con lo que averiguó de verdad en la comunidad y señala qué falta preguntar. La entrevista es un ensayo: lo que responde la IA no se usa como dato.
+\end{enumerate}
+
+\subsection{60--80 | Fase 2: Definir}
+\diapos{8--9.}
+\begin{enumerate}
+\item 60--64: presentar la oración de la diapositiva 8.
+\item 64--68 (diapositiva 9): votación a mano alzada. La mejor definida es la C, porque dice quién, qué necesita y por qué. La A es muy general y la B ya impone la solución.
+\item 68--80: volver a la diapositiva 8. Cada estudiante escribe su versión; el equipo arma una sola, le pide a la IA tres preguntas sobre lo que no queda claro y la corrige. El instructor y el asistente leen la oración de cada equipo.
+\end{enumerate}
+
+\subsection{80--105 | Fase 3: Idear}
+\diapos{10--11.}
+\begin{enumerate}
+\item 80--85: cada estudiante escribe dos ideas sin usar la IA.
+\item 85--93: el equipo le da a la IA su problema y sus ideas, pide cinco más y junta todas sin descartar.
+\item 93--105 (diapositiva 11): el equipo puntúa de 1 a 3 sus tres ideas favoritas con las cuatro preguntas y elige la de más puntos. El instructor confirma que se pueda hacer antes de la Feria.
+\end{enumerate}
+
+\subsection{105--120 | Pausa}
+
+\subsection{120--135 | Fase 4: Prototipar, demostración}
+\diapos{12--13.}
+\begin{enumerate}
+\item 120--125 (diapositiva 12): cada equipo ubica su idea en la tabla y decide con qué herramienta hará la primera versión.
+\item 125--135 (diapositiva 13): el instructor crea un asistente con cuatro partes que dicta el grupo: rol, información, forma y límite. Le hace una pregunta cuya respuesta no está en los datos, quita el límite y repite la pregunta para comparar.
+\end{enumerate}
+
+\subsection{135--175 | Fase 4: primera versión}
+\diapos{14.}
+Cada integrante prepara una parte de las instrucciones; el equipo las junta en un documento compartido y cada uno las pega en su computador para probarlas. En un equipo de cinco, el quinto reúne los datos con su fuente. Los equipos que hacen un afiche, un cuaderno o una encuesta se reparten sus partes. El instructor y el asistente se dividen los equipos para pasar por todos al menos una vez.
+
+\subsection{175--190 | Fase 5: Evaluar}
+\diapos{15.}
+Cada estudiante prueba el prototipo con una pregunta normal, una difícil y una fuera de tema; puede pedirle a la IA más preguntas difíciles. El equipo escoge la falla más importante, cambia las instrucciones y vuelve a probar. Quienes no hicieron un asistente le muestran su prototipo a un integrante que diga qué no se entiende.
+
+\subsection{190--212 | Muestra}
+\diapos{16.}
+Cada equipo lee su oración del problema y enseña el prototipo en un minuto. En el minuto siguiente, el instructor pide dos aciertos y una mejora usando los cuatro criterios de la Feria: relevancia, funcionamiento, presentación e impacto.
+
+\subsection{212--230 | Avance 6 en Moodle}
+\diapos{17.}
+Un integrante sube los bloques 2, 4 y 5. El resto revisa que estén la oración del problema, la idea con su razón, el prototipo y la falla corregida. El instructor y el asistente revisan las entregas.
+
+\subsection{230--240 | Cierre y tarea}
+\diapos{18.}
+Ronda final: qué cambió en su proyecto desde que empezó la clase. Tarea: probar el prototipo con una persona que tenga el problema, anotar qué dijo y conseguir los datos que el prototipo no supo responder.
+
+\subsection{Ajuste del tiempo}
+Si el grupo avanza rápido, se usa la diapositiva 19: la IA hace de jurado y el equipo responde sin ayuda. Si avanza lento, en Idear se puntúan solo dos ideas y en la muestra participan los equipos que falten por revisar; el bloque de la primera versión no se recorta.
+
+\section{Evaluación}
+La evaluación usa dos fuentes:
+\begin{enumerate}
+\item La lista de cotejo, que el asistente completa mientras recorre el aula. Cada casilla se marca con {\sffamily ✓} (logrado), \textasciitilde\ (en proceso) o se deja vacía.
+\item El Avance 6 de cada equipo en Moodle.
+\end{enumerate}
+
+\medskip
+\footnotesize
+\noindent\begin{tabularx}{\textwidth}{@{}l*{5}{>{\centering\arraybackslash}X}@{}}\toprule
+\textbf{Estudiante} & \textbf{Entrevista y notas} & \textbf{Su versión del problema} & \textbf{Ideas propias} & \textbf{Parte del prototipo} & \textbf{Prueba}\\\midrule
+\dots & & & & & \\\bottomrule
+\end{tabularx}
+
+\smallskip
+\textcolor{gris}{Entrevista y notas: hizo cinco preguntas y anotó lo que necesita la persona. Su versión del problema: escribió la oración completa. Ideas propias: escribió dos antes de usar la IA. Parte del prototipo: preparó la parte que le tocó. Prueba: hizo las tres preguntas y anotó qué falló.}
+
+\medskip
+\noindent\begin{tabularx}{\textwidth}{@{}p{2.6cm}XXX@{}}\toprule
+\textbf{Criterio} & \textbf{Inicial} & \textbf{En proceso} & \textbf{Logrado}\\\midrule
+Problema & Es muy general o ya propone la solución. & Dice a quién afecta, pero no por qué ocurre. & Dice quién, qué necesita y por qué.\\
+Solución & No se relaciona con el problema. & Responde al problema, pero no explica por qué se eligió. & Responde al problema, se puede hacer y explica la elección.\\
+Prototipo & Solo está descrito. & Se puede ver o usar en parte. & Se puede probar y se corrigió al menos una falla.\\\bottomrule
+\end{tabularx}
+\normalsize
+
+\section{Recursos y preparación previa}
+\begin{itemize}
+\item Presentación: PDF de 19 diapositivas, proyector y cable o adaptador probados.
+\item Gemini: comprobar si se puede crear un Gem con una cuenta de menor de edad. Si no se puede, los equipos pegan las instrucciones al inicio de un chat nuevo.
+\item Instructor: datos verificados sobre lugares para visitar en el cantón, para la demostración, y el asistente ya probado.
+\item Moodle: tarea Avance 6 visible en la sección Proyecto final.
+\item Asistente técnico: lista de cotejo con los nombres de los estudiantes agrupados por equipo.
+\end{itemize}
+
+\section{Responsabilidades}
+\noindent\begin{tabularx}{\dimexpr\textwidth-4pt\relax}{@{}p{3cm}X@{}}\toprule
+\textbf{Instructor} & Explica las fases, dirige la votación, la demostración y la muestra, valida la idea elegida y acompaña a la mitad de los equipos.\\
+\textbf{Asistente técnico} & Acompaña a la otra mitad de los equipos, resuelve problemas de acceso, controla los tiempos, completa la lista de cotejo y anota el estado de los proyectos.\\
+\textbf{Estudiantes} & Entrevistan a la IA, escriben su versión del problema y sus ideas, preparan una parte del prototipo, lo prueban y suben el avance.\\\bottomrule
+\end{tabularx}
+
+\section{Contingencias}
+\begin{itemize}
+\item Un equipo tiene uno o dos integrantes: entrevista a una o dos personas, puntúa dos ideas y prepara las instrucciones con apoyo del asistente técnico.
+\item Un equipo no tiene claro su problema: el instructor lo acompaña en Definir hasta que tenga una oración, aunque llegue al prototipo con menos tiempo.
+\item Se agota el uso gratuito: pasar de Gemini a ChatGPT, o al revés, y pegar allí las instrucciones guardadas en el documento compartido.
+\item La IA inventa datos sobre el cantón: usarlo como ejemplo y revisar la información y el límite de las instrucciones.
+\item No hay internet: las fases 1 a 3 se hacen en papel, con un compañero en el papel de la persona entrevistada, y el prototipo se dibuja.
+\item Privacidad: no se escriben en la IA nombres, teléfonos ni datos de personas reales.
+\end{itemize}
+\end{document}

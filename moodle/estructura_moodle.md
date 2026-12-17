@@ -11,6 +11,7 @@ Cada sesión es una sección de Moodle cuyo nombre es el tema de la sesión, esc
 | Sesión 3 | ¿Cómo crea imágenes, audio y video la IA? |
 | Sesión 4 | ¿Qué herramientas hay para crear video con IA? |
 | Sesión 5 | ¿Cómo puede ayudarme la IA a estudiar? |
+| Sesión 6 | ¿Cómo diseñar una solución con IA para mi comunidad? |
 
 Dentro de cada sección van los mismos elementos y en este orden:
 
@@ -80,11 +81,11 @@ Antes de crear esta sección, arma los equipos en *Participantes → Grupos*: un
 | 3 | 3 | 1 y 6 | Logo, portada, locución y reel. |
 | 4 | 4 | 1 a 4 y 6 | Ficha actualizada en clase y el mejor clip de video del proyecto, con su herramienta y prompt. |
 | 5 | 5 | 3, 4 y 6 | Datos revisados con NotebookLM, preguntas de la Feria con respuesta e infografía o resumen en audio. |
-| 6 | 6 | 2 y 4 | Problema en una oración y solución elegida (ficha de diseño). |
+| 6 | 6 | 2, 4 y 5 | Problema en una oración, solución elegida y primera versión del prototipo. |
 | 7 | 7 | 5 | Prototipo funcionando: enlace, capturas o video corto. |
 | 8 | 8 | 7 | Qué aprendimos y siguiente paso; textos finales revisados. |
 
-Los avances 6 a 8 se detallan al planificar cada sesión.
+Los avances 7 y 8 se detallan al planificar cada sesión.
 
 **Instrucciones de Avance 1:**
 
@@ -131,6 +132,15 @@ Revisa el tamaño máximo de archivo del curso en Moodle: un reel de 30 segundos
 > **Bloque 6.** La infografía (imagen) o el resumen en audio (.mp3) del proyecto, descargados de NotebookLM.
 >
 > Si les falta algún bloque de avances anteriores, complétenlo también. No suban nombres ni teléfonos de personas entrevistadas.
+
+**Instrucciones de Avance 6** (se completa en clase, en la sesión 6):
+
+> Escriban el número del bloque antes de cada respuesta.
+> **Bloque 2.** La oración final del problema («[Persona] necesita una manera de… porque…») y a quién afecta.
+> **Bloque 4.** La idea que eligieron, por qué la eligieron y qué hace la IA en ella.
+> **Bloque 5.** La primera versión del prototipo: las instrucciones que escribieron, un enlace o una captura, y una falla que encontraron y cómo la corrigieron.
+>
+> Indiquen qué partes hicieron con ayuda de la IA. La entrevista que ensayaron con la IA no es un dato real: no la incluyan como fuente.
 
 ---|---|---|---|
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
@@ -273,6 +283,29 @@ Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 5 e
 - En español y de menos de 8 minutos.
 - Muestra cómo subir fuentes a NotebookLM y hacerle preguntas.
 - Si es posible, muestra las tarjetas, el cuestionario o el resumen en audio.
+
+---
+
+## ¿Cómo diseñar una solución con IA para mi comunidad? (sesión 6)
+
+| Orden | Elemento | Tipo | Configuración |
+|---|---|---|---|
+| 1 | Introducción | Área de texto y medios | Texto abajo. |
+| 2 | Video: ¿qué es Design Thinking? | URL | Ver criterios abajo. |
+| 3 | Presentación de la sesión 6 | Archivo | `sesion6/presentation/presentation_6.pdf` |
+| 4 | Plan de la sesión 6 | Archivo, **oculto** | `sesion6/plan/plan_sesion_6.pdf` (incluye la lista de cotejo). |
+
+Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 6 en la sección Proyecto final.
+
+**Introducción:**
+
+> En esta sesión diseñamos la solución de su proyecto con Design Thinking, una forma de resolver problemas que empieza por las personas. Vamos a entender a quién afecta el problema, escribirlo en una oración, buscar ideas, construir una primera versión y probarla. En cada paso veremos en qué ayuda la IA y qué les toca decidir a ustedes.
+>
+> **Para traer:** lo que han averiguado sobre su problema y lo que ya subieron a Moodle.
+
+**Criterios para elegir el video:**
+- En español y de menos de 6 minutos.
+- Explica las cinco fases (empatizar, definir, idear, prototipar y evaluar) con un ejemplo sencillo.
 
 ---
 
