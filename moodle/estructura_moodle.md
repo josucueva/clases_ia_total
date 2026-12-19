@@ -297,9 +297,10 @@ Esta sesión no tiene tarea individual. En clase, cada equipo sube el Avance 5 e
 | 1 | Introducción | Área de texto y medios | Texto abajo. |
 | 2 | Video: ¿qué es Design Thinking? | URL | Ver criterios abajo. |
 | 3 | Presentación de la sesión 6 | Archivo | `sesion6/presentation/presentation_6.pdf` |
-| 4 | Plan de la sesión 6 | Archivo, **oculto** | `sesion6/plan/plan_sesion_6.pdf` (incluye la lista de cotejo). |
+| 4 | Concurso navideño | Foro | *Tipo de foro:* «Foro para uso general». Sin modo de grupo, para que todos vean las imágenes. Un integrante publica por su equipo. Texto abajo. |
+| 5 | Plan de la sesión 6 | Archivo, **oculto** | `sesion6/plan/plan_sesion_6.pdf` (incluye la lista de cotejo). |
 
-Esta sesión no tiene tarea individual. En clase, cada equipo actualiza Problema y Solución, sube su Prototipo y empieza a completar las partes que le faltan.
+Esta sesión no tiene tarea individual; el concurso navideño es por equipos. En clase, cada equipo actualiza Problema y Solución, sube su Prototipo y empieza a completar las partes que le faltan.
 
 **Introducción:**
 
@@ -310,6 +311,14 @@ Esta sesión no tiene tarea individual. En clase, cada equipo actualiza Problema
 **Criterios para elegir el video:**
 - En español y de menos de 6 minutos.
 - Explica las cinco fases (empatizar, definir, idear, prototipar y evaluar) con un ejemplo sencillo.
+
+**Descripción del foro Concurso navideño:**
+
+> Cada equipo crea con IA una imagen que reúna tres cosas: un lugar reconocible de San Juan Bosco, la naturaleza del cantón y la Navidad. Un integrante publica **una sola imagen por equipo**, con el número del equipo en el título, el prompt que usaron y la herramienta (Gemini o ChatGPT).
+>
+> No se permiten caras de personas reales. Si suben una foto como referencia, que sea propia y sin personas.
+>
+> El jurado elige a los ganadores por los tres elementos, la creatividad, la calidad de la imagen y el prompt. Hay premio para el primer y el segundo lugar.
 
 ---
 

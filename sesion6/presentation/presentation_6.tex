@@ -91,7 +91,7 @@
     \panel{1102}{320}{1344}{500}
     \centernode{1223}{360}{210}{14}{18}{5}
     \centernode{1223}{440}{205}{10}{14}{Muestra y entregas}
-    \mentinode{55}{590}{1280}{9}{14}{Pausa a la mitad de la clase.}
+    \mentinode{55}{590}{1280}{9}{14}{Después de la pausa: concurso navideño de imágenes.}
   \end{tikzpicture}
 \end{frame}
 
@@ -280,6 +280,50 @@
   \end{tikzpicture}
 \end{frame}
 
+% Concurso: consigna.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Concurso}}
+    \mentinode{54}{150}{1280}{19.5}{24}{Concurso navideño de imágenes}
+    \mentinode{55}{240}{1280}{10}{15}{Por equipos. Cada equipo crea con IA una imagen que reúna:}
+    \panel{54}{300}{474}{450}
+    \centernode{264}{340}{380}{12}{16}{San Juan Bosco}
+    \centernode{264}{405}{360}{9}{13}{Un lugar reconocible del cantón.}
+    \panel{504}{300}{924}{450}
+    \centernode{714}{340}{380}{12}{16}{Naturaleza}
+    \centernode{714}{405}{360}{9}{13}{Selva, ríos, plantas o animales.}
+    \panel{954}{300}{1344}{450}
+    \centernode{1149}{340}{350}{12}{16}{Navidad}
+    \centernode{1149}{405}{330}{9}{13}{Luces, pesebre o adornos.}
+    \caja{54}{490}{684}{600}{imagenB}
+    \centernode{369}{545}{580}{14}{18}{Premio al 1.er lugar}
+    \caja{714}{490}{1344}{600}{imagenB}
+    \centernode{1029}{545}{580}{14}{18}{Premio al 2.º lugar}
+    \mentinode{55}{650}{1280}{9}{14}{El jurado elige a los ganadores por los tres elementos, la creatividad, la calidad de la imagen y el prompt.}
+  \end{tikzpicture}
+\end{frame}
+
+% Concurso: cómo participar.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Concurso}}
+    \mentinode{54}{150}{1280}{19.5}{24}{Cómo participar}
+    \panel{54}{240}{1344}{408}
+    \foreach \y in {296,352}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{253}{230}{9}{13}{\textbf{1. Prueben}}
+    \mentinode{330}{253}{980}{9}{13}{Cada integrante crea una versión en Gemini o ChatGPT.}
+    \mentinode{80}{309}{230}{9}{13}{\textbf{2. Elijan}}
+    \mentinode{330}{309}{980}{9}{13}{Escojan la mejor y mejoren juntos el prompt hasta que les guste.}
+    \mentinode{80}{365}{230}{9}{13}{\textbf{3. Publiquen}}
+    \mentinode{330}{365}{980}{9}{13}{Uno sube una sola imagen al foro «Concurso navideño», con el prompt.}
+    \caja{54}{440}{1344}{570}{imagenB}
+    \centernode{699}{505}{1220}{9}{14}{«Crea una imagen navideña de [lugar de San Juan Bosco], que es [cómo es el lugar]. Incluye [plantas, animales o paisaje] y [adornos navideños]. Estilo [ilustración, foto, acuarela...], de [día o noche].»}
+    \mentinode{55}{615}{1280}{9}{14}{Si la IA no conoce el lugar, descríbanlo o suban una foto propia del lugar, sin personas.}
+    \mentinode{55}{670}{1280}{9}{14}{No se permiten caras de personas reales.}
+  \end{tikzpicture}
+\end{frame}
+
 % Prototipar: herramienta.
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
@@ -450,6 +494,19 @@
     \centernode{1135}{605}{396}{10}{13}{12. Paraíso natural}
     \centernode{1135}{657}{370}{8.5}{11}{Nombre, portada e investigación\par}
     \mentinode{55}{722}{1280}{9}{14}{Repártanse las partes. Lo que no terminen hoy, súbanlo antes de la próxima sesión.}
+  \end{tikzpicture}
+\end{frame}
+
+% Concurso: ganadores.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{55}{100}{1280}{8}{11}{\textcolor{azul}{Concurso}}
+    \mentinode{54}{150}{1280}{19.5}{24}{Ganadores del concurso navideño}
+    \panel{54}{260}{684}{560}
+    \centernode{369}{410}{580}{19.5}{24}{1.er lugar}
+    \panel{714}{260}{1344}{560}
+    \centernode{1029}{410}{580}{19.5}{24}{2.º lugar}
+    \mentinode{55}{620}{1280}{9}{14}{Se muestran las imágenes desde el foro. Gracias a todos los que participaron.}
   \end{tikzpicture}
 \end{frame}
 
