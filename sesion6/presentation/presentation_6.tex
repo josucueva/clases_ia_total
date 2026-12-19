@@ -99,7 +99,7 @@
 \begin{frame}[plain]
   \begin{tikzpicture}[remember picture,overlay]
     \mentinode{54}{150}{560}{19.5}{24}{Avance del proyecto final}
-    \mentinode{55}{330}{560}{10}{15}{En 90 segundos, cada equipo cuenta:}
+    \mentinode{55}{330}{560}{10}{15}{En 60 segundos, cada equipo cuenta:}
     \mentinode{55}{410}{560}{9}{14}{1. Qué problema quieren resolver}
     \mentinode{55}{470}{560}{9}{14}{2. Qué es lo que menos claro tienen}
     \mentinode{55}{570}{560}{8}{13}{Hoy trabajamos justo en esa parte.}
@@ -157,6 +157,27 @@
     \mentinode{310}{513}{430}{9}{12}{Inventar preguntas difíciles}
     \mentinode{760}{513}{560}{9}{12}{Prueban y corrigen}
     \mentinode{55}{610}{1280}{9}{14}{La IA propone. Ustedes conocen a su comunidad y deciden.}
+  \end{tikzpicture}
+\end{frame}
+
+% Ejemplo completo.
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \mentinode{54}{140}{1280}{19.5}{24}{Un ejemplo de principio a fin}
+    \panel{54}{240}{1344}{550}
+    \foreach \y in {296,382,438,494}
+      \draw[white,line width=1.5pt] \pt{54}{\y} -- \pt{1344}{\y};
+    \mentinode{80}{253}{230}{9}{13}{\textbf{Empatizar}}
+    \mentinode{330}{253}{980}{9}{13}{Una turista llega al cantón y no sabe qué visitar.\par}
+    \mentinode{80}{309}{230}{9}{13}{\textbf{Definir}}
+    \mentinode{330}{309}{980}{9}{13}{Los visitantes necesitan una manera de saber qué conocer, porque la información está dispersa.\par}
+    \mentinode{80}{395}{230}{9}{13}{\textbf{Idear}}
+    \mentinode{330}{395}{980}{9}{13}{Un mapa, un afiche o un asistente. Eligen el asistente.\par}
+    \mentinode{80}{451}{230}{9}{13}{\textbf{Prototipar}}
+    \mentinode{330}{451}{980}{9}{13}{Un asistente con datos de tres lugares.\par}
+    \mentinode{80}{507}{230}{9}{13}{\textbf{Evaluar}}
+    \mentinode{330}{507}{980}{9}{13}{Inventó un horario. Agregan un límite: «Si no tienes el dato, dilo».\par}
+    \mentinode{55}{600}{1280}{9}{14}{Cada fase usa lo que salió de la anterior.}
   \end{tikzpicture}
 \end{frame}
 
